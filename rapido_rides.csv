@@ -1,0 +1,1001 @@
+Booking_ID,Date,Time,City,Vehicle_Type,Booking_Status,Cancellation_Reason,Ride_Distance_KM,Fare_Amount,Customer_Rating,Driver_Rating
+RAP1001,2026-06-13,07:47:00,Delhi,Bike,Completed,N/A,2.3,65.6,5,3
+RAP1002,2026-04-19,03:05:00,Hyderabad,Bike,Completed,N/A,7.3,124.6,5,5
+RAP1003,2026-02-26,12:17:00,Bangalore,Auto,Completed,N/A,8.5,159.0,3,5
+RAP1004,2026-03-28,06:24:00,Bangalore,Bike,Completed,N/A,4.1,65.2,5,5
+RAP1005,2026-04-07,06:18:00,Chennai,Cab,Completed,N/A,8.2,197.4,1,4
+RAP1006,2026-03-16,22:54:00,Hyderabad,Cab,Completed,N/A,15.2,360.4,3,4
+RAP1007,2026-06-21,08:59:00,Bangalore,Auto,Completed,N/A,13.5,236.0,4,4
+RAP1008,2026-06-13,16:14:00,Delhi,Auto,Cancelled by Customer,Change of Mind,12.6,0.0,,
+RAP1009,2026-03-22,11:04:00,Hyderabad,Cab,Completed,N/A,22.4,513.8,5,4
+RAP1010,2026-06-14,12:16:00,Hyderabad,Bike,Completed,N/A,4.0,81.0,4,5
+RAP1011,2026-04-03,08:08:00,Chennai,Bike,Cancelled by Customer,Driver Delayed,3.6,0.0,,
+RAP1012,2026-02-10,17:27:00,Chennai,Bike,Completed,N/A,12.0,175.0,4,5
+RAP1013,2026-01-03,16:07:00,Chennai,Auto,Cancelled by Customer,Address Issue,3.0,0.0,,
+RAP1014,2026-04-22,07:00:00,Delhi,Cab,Cancelled by Customer,High Demand Pricing,13.8,0.0,,
+RAP1015,2026-06-10,09:40:00,Chennai,Auto,Completed,N/A,14.1,257.6,5,5
+RAP1016,2026-01-01,15:31:00,Bangalore,Bike,Completed,N/A,11.8,181.6,4,3
+RAP1017,2026-05-26,20:05:00,Mumbai,Auto,Cancelled by Driver,High Demand Pricing,11.8,0.0,,
+RAP1018,2026-02-02,16:35:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,14.5,0.0,,
+RAP1019,2026-05-19,17:44:00,Hyderabad,Auto,Completed,N/A,12.6,227.6,4,5
+RAP1020,2026-01-31,08:04:00,Delhi,Bike,Completed,N/A,7.6,106.2,2,5
+RAP1021,2026-02-28,06:02:00,Delhi,Bike,Completed,N/A,8.4,121.8,4,5
+RAP1022,2026-05-27,15:15:00,Mumbai,Auto,Completed,N/A,3.1,77.6,4,4
+RAP1023,2026-01-14,16:41:00,Bangalore,Bike,Completed,N/A,9.8,135.6,4,4
+RAP1024,2026-04-25,07:11:00,Delhi,Bike,Cancelled by Customer,Driver Delayed,7.5,0.0,,
+RAP1025,2026-05-21,06:41:00,Chennai,Auto,Cancelled by Driver,Change of Mind,3.7,0.0,,
+RAP1026,2026-05-05,13:55:00,Mumbai,Cab,Completed,N/A,3.1,95.2,4,5
+RAP1027,2026-04-27,09:44:00,Chennai,Auto,Completed,N/A,4.6,94.6,5,5
+RAP1028,2026-05-19,06:20:00,Bangalore,Bike,Completed,N/A,11.1,164.2,3,5
+RAP1029,2026-01-21,18:04:00,Chennai,Bike,Cancelled by Customer,Vehicle Breakdown,3.1,0.0,,
+RAP1030,2026-05-26,08:38:00,Bangalore,Auto,Completed,N/A,11.1,208.6,4,4
+RAP1031,2026-06-21,17:15:00,Delhi,Bike,Completed,N/A,4.4,77.8,5,5
+RAP1032,2026-01-03,12:36:00,Bangalore,Bike,Completed,N/A,4.1,75.2,5,5
+RAP1033,2026-04-05,09:28:00,Chennai,Auto,Completed,N/A,17.8,319.8,4,5
+RAP1034,2026-05-22,09:42:00,Bangalore,Cab,Completed,N/A,6.1,152.2,5,4
+RAP1035,2026-03-14,15:45:00,Delhi,Bike,Completed,N/A,4.1,79.2,4,5
+RAP1036,2026-01-14,06:27:00,Delhi,Bike,Completed,N/A,2.6,54.2,3,4
+RAP1037,2026-06-30,11:00:00,Bangalore,Bike,Cancelled by Customer,Change of Mind,8.9,0.0,,
+RAP1038,2026-04-05,15:09:00,Mumbai,Bike,Completed,N/A,10.9,170.8,5,2
+RAP1039,2026-04-02,08:15:00,Bangalore,Bike,Completed,N/A,10.6,161.2,5,5
+RAP1040,2026-03-02,19:51:00,Hyderabad,Cab,Completed,N/A,22.9,528.8,5,4
+RAP1041,2026-06-21,19:51:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,6.7,0.0,,
+RAP1042,2026-01-10,18:14:00,Hyderabad,Auto,Completed,N/A,6.5,144.0,5,4
+RAP1043,2026-06-18,08:21:00,Delhi,Cab,Cancelled by Driver,Address Issue,6.2,0.0,,
+RAP1044,2026-05-11,11:53:00,Chennai,Bike,Completed,N/A,10.7,151.4,3,5
+RAP1045,2026-03-09,04:38:00,Mumbai,Bike,Cancelled by Customer,Vehicle Breakdown,9.7,0.0,,
+RAP1046,2026-05-11,07:57:00,Chennai,Bike,Completed,N/A,5.9,101.8,5,5
+RAP1047,2026-06-21,08:27:00,Bangalore,Cab,Cancelled by Driver,High Demand Pricing,5.7,0.0,,
+RAP1048,2026-02-01,17:19:00,Chennai,Bike,Completed,N/A,5.5,90.0,5,4
+RAP1049,2026-06-20,20:43:00,Hyderabad,Auto,Completed,N/A,10.5,183.0,4,4
+RAP1050,2026-05-29,15:20:00,Mumbai,Bike,Completed,N/A,6.7,120.4,5,5
+RAP1051,2026-02-13,16:18:00,Chennai,Auto,Completed,N/A,3.0,87.0,4,4
+RAP1052,2026-02-20,07:02:00,Hyderabad,Cab,Completed,N/A,23.7,550.4,4,5
+RAP1053,2026-02-19,17:24:00,Mumbai,Bike,Completed,N/A,8.6,142.2,5,5
+RAP1054,2026-04-19,08:51:00,Chennai,Bike,Completed,N/A,11.1,151.2,4,5
+RAP1055,2026-06-20,14:35:00,Chennai,Bike,Cancelled by Customer,Vehicle Breakdown,9.8,0.0,,
+RAP1056,2026-05-10,11:58:00,Chennai,Bike,Completed,N/A,10.5,155.0,4,4
+RAP1057,2026-06-13,09:49:00,Chennai,Bike,Completed,N/A,6.0,109.0,4,4
+RAP1058,2026-03-23,19:05:00,Hyderabad,Bike,Completed,N/A,2.9,55.8,2,4
+RAP1059,2026-05-19,12:03:00,Hyderabad,Auto,Completed,N/A,14.2,264.2,1,5
+RAP1060,2026-05-28,10:00:00,Delhi,Bike,Completed,N/A,10.8,157.6,4,5
+RAP1061,2026-06-04,19:31:00,Hyderabad,Bike,Completed,N/A,5.4,100.8,5,4
+RAP1062,2026-02-12,18:58:00,Hyderabad,Cab,Completed,N/A,27.5,638.0,5,2
+RAP1063,2026-06-14,11:55:00,Mumbai,Bike,Completed,N/A,4.7,85.4,4,5
+RAP1064,2026-04-08,09:53:00,Mumbai,Bike,Completed,N/A,1.4,48.8,2,5
+RAP1065,2026-02-27,16:49:00,Bangalore,Auto,Cancelled by Driver,Change of Mind,12.8,0.0,,
+RAP1066,2026-06-09,07:08:00,Mumbai,Auto,Completed,N/A,5.1,118.6,4,4
+RAP1067,2026-06-05,15:47:00,Bangalore,Auto,Completed,N/A,6.6,138.6,1,4
+RAP1068,2026-06-23,19:24:00,Mumbai,Cab,Completed,N/A,19.0,453.0,4,5
+RAP1069,2026-03-19,18:38:00,Bangalore,Auto,Completed,N/A,2.2,67.2,4,4
+RAP1070,2026-05-10,16:00:00,Mumbai,Auto,Completed,N/A,17.4,313.4,5,4
+RAP1071,2026-02-09,12:46:00,Chennai,Cab,Completed,N/A,24.8,577.6,5,4
+RAP1072,2026-06-01,09:54:00,Hyderabad,Auto,Completed,N/A,16.0,278.0,5,5
+RAP1073,2026-06-21,10:01:00,Mumbai,Cab,Completed,N/A,8.7,231.4,4,4
+RAP1074,2026-06-02,16:17:00,Chennai,Bike,Cancelled by Driver,Driver Delayed,4.8,0.0,,
+RAP1075,2026-04-15,13:48:00,Hyderabad,Auto,Completed,N/A,9.6,193.6,1,4
+RAP1076,2026-04-14,16:19:00,Chennai,Bike,Completed,N/A,4.9,96.8,5,4
+RAP1077,2026-04-27,09:16:00,Hyderabad,Bike,Completed,N/A,2.5,62.0,5,5
+RAP1078,2026-02-19,08:30:00,Delhi,Auto,Cancelled by Driver,High Demand Pricing,9.6,0.0,,
+RAP1079,2026-01-26,18:18:00,Hyderabad,Bike,Completed,N/A,8.8,124.6,4,5
+RAP1080,2026-05-22,09:08:00,Mumbai,Bike,Completed,N/A,4.3,81.6,4,4
+RAP1081,2026-01-14,08:55:00,Mumbai,Bike,Completed,N/A,6.5,111.0,5,3
+RAP1082,2026-02-08,18:19:00,Bangalore,Cab,Completed,N/A,23.6,553.2,5,5
+RAP1083,2026-05-14,10:58:00,Mumbai,Bike,Completed,N/A,5.8,102.6,5,5
+RAP1084,2026-01-26,20:13:00,Hyderabad,Bike,Completed,N/A,3.8,77.6,2,1
+RAP1085,2026-04-26,16:30:00,Delhi,Bike,Completed,N/A,4.3,80.6,2,4
+RAP1086,2026-03-09,17:40:00,Chennai,Auto,Cancelled by Driver,Vehicle Breakdown,3.0,0.0,,
+RAP1087,2026-02-27,16:58:00,Delhi,Auto,Completed,N/A,4.2,91.2,5,5
+RAP1088,2026-03-15,12:29:00,Delhi,Auto,Cancelled by Driver,High Demand Pricing,8.8,0.0,,
+RAP1089,2026-04-23,06:02:00,Mumbai,Auto,Completed,N/A,1.9,52.4,5,5
+RAP1090,2026-05-28,15:01:00,Delhi,Auto,Cancelled by Customer,Change of Mind,7.9,0.0,,
+RAP1091,2026-06-16,12:17:00,Hyderabad,Cab,Completed,N/A,25.0,567.0,4,4
+RAP1092,2026-03-24,16:54:00,Hyderabad,Bike,Completed,N/A,4.3,78.6,5,5
+RAP1093,2026-04-27,06:16:00,Delhi,Bike,Cancelled by Customer,High Demand Pricing,12.6,0.0,,
+RAP1094,2026-01-01,16:34:00,Mumbai,Bike,Completed,N/A,5.1,100.2,4,4
+RAP1095,2026-01-14,08:35:00,Hyderabad,Cab,Completed,N/A,21.9,499.8,1,5
+RAP1096,2026-03-03,17:19:00,Chennai,Bike,Completed,N/A,3.6,61.2,4,3
+RAP1097,2026-02-09,13:45:00,Delhi,Bike,Completed,N/A,10.2,152.4,4,5
+RAP1098,2026-04-09,08:38:00,Chennai,Auto,Completed,N/A,2.7,82.2,5,4
+RAP1099,2026-05-10,08:00:00,Delhi,Auto,Cancelled by Customer,High Demand Pricing,15.0,0.0,,
+RAP1100,2026-05-06,19:28:00,Chennai,Bike,Completed,N/A,9.4,139.8,4,4
+RAP1101,2026-02-18,22:15:00,Chennai,Bike,Cancelled by Customer,Vehicle Breakdown,2.1,0.0,,
+RAP1102,2026-05-02,16:51:00,Mumbai,Bike,Completed,N/A,10.1,140.2,4,2
+RAP1103,2026-05-09,21:21:00,Bangalore,Cab,Completed,N/A,17.2,407.4,1,4
+RAP1104,2026-06-17,21:04:00,Mumbai,Auto,Completed,N/A,11.8,215.8,5,5
+RAP1105,2026-06-22,18:24:00,Delhi,Auto,Cancelled by Customer,Vehicle Breakdown,13.3,0.0,,
+RAP1106,2026-01-10,15:15:00,Delhi,Cab,Completed,N/A,14.7,341.4,5,5
+RAP1107,2026-01-26,12:44:00,Delhi,Cab,Completed,N/A,24.5,563.0,4,4
+RAP1108,2026-03-04,14:36:00,Hyderabad,Bike,Completed,N/A,10.6,161.2,5,4
+RAP1109,2026-05-30,07:29:00,Delhi,Bike,Completed,N/A,10.9,159.8,5,5
+RAP1110,2026-02-10,06:22:00,Chennai,Bike,Cancelled by Driver,Address Issue,7.7,0.0,,
+RAP1111,2026-03-19,08:24:00,Mumbai,Bike,Completed,N/A,5.1,85.2,5,4
+RAP1112,2026-06-18,11:00:00,Chennai,Cab,Cancelled by Customer,Driver Delayed,13.8,0.0,,
+RAP1113,2026-05-08,18:57:00,Delhi,Auto,Completed,N/A,14.7,257.2,5,5
+RAP1114,2026-06-23,17:49:00,Hyderabad,Auto,Cancelled by Driver,Driver Delayed,5.7,0.0,,
+RAP1115,2026-04-23,03:23:00,Hyderabad,Bike,Completed,N/A,9.3,131.6,4,5
+RAP1116,2026-04-04,14:58:00,Delhi,Auto,Completed,N/A,15.1,271.6,5,4
+RAP1117,2026-03-28,18:29:00,Bangalore,Bike,Cancelled by Driver,Vehicle Breakdown,14.6,0.0,,
+RAP1118,2026-05-23,10:50:00,Mumbai,Bike,Completed,N/A,6.1,109.2,5,4
+RAP1119,2026-04-08,18:23:00,Bangalore,Auto,Completed,N/A,11.7,219.2,4,5
+RAP1120,2026-06-15,06:52:00,Mumbai,Cab,Completed,N/A,14.0,327.0,1,2
+RAP1121,2026-05-07,07:15:00,Chennai,Bike,Completed,N/A,8.4,138.8,5,5
+RAP1122,2026-05-31,17:09:00,Mumbai,Auto,Cancelled by Customer,High Demand Pricing,7.0,0.0,,
+RAP1123,2026-03-13,03:23:00,Hyderabad,Bike,Cancelled by Driver,Address Issue,2.8,0.0,,
+RAP1124,2026-06-25,10:57:00,Delhi,Bike,Completed,N/A,11.7,169.4,2,4
+RAP1125,2026-06-13,15:01:00,Bangalore,Auto,Completed,N/A,3.6,90.6,4,5
+RAP1126,2026-05-22,08:13:00,Hyderabad,Bike,Completed,N/A,10.9,145.8,4,5
+RAP1127,2026-02-03,14:51:00,Hyderabad,Bike,Cancelled by Customer,Change of Mind,1.7,0.0,,
+RAP1128,2026-03-02,15:01:00,Hyderabad,Bike,Completed,N/A,5.7,86.4,5,4
+RAP1129,2026-04-03,13:06:00,Mumbai,Bike,Cancelled by Driver,Driver Delayed,11.3,0.0,,
+RAP1130,2026-06-18,14:29:00,Bangalore,Bike,Completed,N/A,5.5,102.0,3,5
+RAP1131,2026-04-24,06:05:00,Delhi,Auto,Completed,N/A,6.0,131.0,5,5
+RAP1132,2026-04-08,23:33:00,Delhi,Bike,Completed,N/A,2.3,64.6,3,5
+RAP1133,2026-05-22,17:13:00,Mumbai,Bike,Completed,N/A,4.9,87.8,4,5
+RAP1134,2026-03-22,11:42:00,Delhi,Bike,Completed,N/A,11.2,151.4,2,3
+RAP1135,2026-04-21,06:47:00,Delhi,Auto,Completed,N/A,11.2,211.2,5,5
+RAP1136,2026-04-16,10:42:00,Mumbai,Cab,Completed,N/A,29.1,674.2,4,3
+RAP1137,2026-05-10,08:42:00,Mumbai,Bike,Completed,N/A,10.3,149.6,3,4
+RAP1138,2026-02-27,18:54:00,Chennai,Cab,Cancelled by Customer,High Demand Pricing,10.6,0.0,,
+RAP1139,2026-05-23,03:59:00,Delhi,Bike,Completed,N/A,9.4,137.8,4,4
+RAP1140,2026-02-06,14:25:00,Bangalore,Bike,Completed,N/A,1.5,56.0,4,4
+RAP1141,2026-04-27,10:23:00,Delhi,Auto,Cancelled by Customer,High Demand Pricing,9.5,0.0,,
+RAP1142,2026-01-14,07:48:00,Chennai,Bike,Completed,N/A,6.0,100.0,4,4
+RAP1143,2026-03-11,08:32:00,Bangalore,Bike,Completed,N/A,8.5,135.0,4,5
+RAP1144,2026-01-12,08:38:00,Bangalore,Bike,Completed,N/A,3.5,61.0,5,4
+RAP1145,2026-01-31,00:47:00,Mumbai,Bike,Completed,N/A,8.8,136.6,5,5
+RAP1146,2026-04-01,06:55:00,Bangalore,Bike,Completed,N/A,2.0,49.0,5,5
+RAP1147,2026-06-13,11:07:00,Mumbai,Bike,Completed,N/A,9.9,152.8,4,5
+RAP1148,2026-04-03,06:54:00,Bangalore,Bike,Completed,N/A,6.9,109.8,5,5
+RAP1149,2026-02-26,09:10:00,Bangalore,Bike,Completed,N/A,6.7,119.4,4,5
+RAP1150,2026-06-15,18:15:00,Bangalore,Bike,Completed,N/A,7.7,131.4,5,3
+RAP1151,2026-06-10,13:48:00,Chennai,Auto,Completed,N/A,16.7,300.2,5,5
+RAP1152,2026-03-24,19:40:00,Delhi,Bike,Completed,N/A,6.0,96.0,5,5
+RAP1153,2026-04-01,13:19:00,Mumbai,Bike,Completed,N/A,10.2,139.4,5,5
+RAP1154,2026-01-24,15:32:00,Mumbai,Bike,Completed,N/A,9.8,133.6,4,5
+RAP1155,2026-06-16,08:38:00,Mumbai,Bike,Cancelled by Driver,Vehicle Breakdown,2.9,0.0,,
+RAP1156,2026-03-29,22:05:00,Chennai,Auto,Completed,N/A,13.2,240.2,4,5
+RAP1157,2026-04-04,10:18:00,Mumbai,Bike,Completed,N/A,7.7,132.4,5,4
+RAP1158,2026-03-26,06:43:00,Mumbai,Bike,Completed,N/A,8.3,133.6,5,4
+RAP1159,2026-05-30,16:58:00,Delhi,Bike,Completed,N/A,8.4,119.8,5,5
+RAP1160,2026-03-21,14:41:00,Delhi,Auto,Completed,N/A,15.2,281.2,5,5
+RAP1161,2026-01-24,16:27:00,Chennai,Bike,Completed,N/A,3.1,58.2,4,5
+RAP1162,2026-02-19,08:08:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,8.4,0.0,,
+RAP1163,2026-05-19,18:56:00,Chennai,Bike,Completed,N/A,9.5,133.0,5,4
+RAP1164,2026-02-16,18:49:00,Chennai,Auto,Completed,N/A,8.7,167.2,4,5
+RAP1165,2026-04-24,15:48:00,Mumbai,Bike,Completed,N/A,11.6,179.2,4,5
+RAP1166,2026-04-05,16:36:00,Mumbai,Bike,Completed,N/A,5.3,94.6,4,4
+RAP1167,2026-02-21,18:08:00,Delhi,Bike,Completed,N/A,5.2,80.4,5,5
+RAP1168,2026-02-01,09:48:00,Hyderabad,Bike,Cancelled by Driver,Change of Mind,12.7,0.0,,
+RAP1169,2026-01-24,20:14:00,Mumbai,Cab,Cancelled by Driver,Vehicle Breakdown,2.2,0.0,,
+RAP1170,2026-05-09,10:24:00,Bangalore,Bike,Completed,N/A,11.3,172.6,5,5
+RAP1171,2026-02-05,04:58:00,Mumbai,Auto,Completed,N/A,13.1,238.6,5,5
+RAP1172,2026-01-05,08:53:00,Hyderabad,Bike,Completed,N/A,6.9,100.8,5,4
+RAP1173,2026-02-01,05:26:00,Chennai,Bike,Completed,N/A,11.0,166.0,4,5
+RAP1174,2026-05-28,08:09:00,Delhi,Bike,Completed,N/A,3.8,73.6,3,5
+RAP1175,2026-05-15,22:04:00,Chennai,Bike,Cancelled by Customer,High Demand Pricing,9.0,0.0,,
+RAP1176,2026-04-10,19:02:00,Mumbai,Cab,Completed,N/A,3.4,114.8,2,4
+RAP1177,2026-06-18,15:49:00,Chennai,Auto,Completed,N/A,2.2,67.2,4,5
+RAP1178,2026-06-25,12:44:00,Mumbai,Auto,Cancelled by Customer,Driver Delayed,11.2,0.0,,
+RAP1179,2026-04-28,04:12:00,Bangalore,Auto,Cancelled by Customer,Address Issue,14.1,0.0,,
+RAP1180,2026-05-12,11:52:00,Chennai,Bike,Completed,N/A,8.2,122.4,4,5
+RAP1181,2026-06-17,09:07:00,Delhi,Bike,Completed,N/A,5.9,97.8,4,4
+RAP1182,2026-06-27,13:59:00,Chennai,Bike,Completed,N/A,5.8,97.6,5,5
+RAP1183,2026-05-20,09:06:00,Bangalore,Bike,Completed,N/A,6.0,109.0,4,5
+RAP1184,2026-03-31,12:46:00,Delhi,Auto,Completed,N/A,12.1,233.6,5,3
+RAP1185,2026-06-13,11:32:00,Hyderabad,Cab,Completed,N/A,19.4,466.8,4,3
+RAP1186,2026-03-02,17:23:00,Delhi,Bike,Completed,N/A,7.7,128.4,4,4
+RAP1187,2026-04-24,17:36:00,Hyderabad,Bike,Completed,N/A,8.2,120.4,5,2
+RAP1188,2026-02-17,13:24:00,Chennai,Bike,Cancelled by Customer,Vehicle Breakdown,4.4,0.0,,
+RAP1189,2026-06-06,09:58:00,Mumbai,Bike,Completed,N/A,2.0,44.0,5,4
+RAP1190,2026-01-23,18:54:00,Delhi,Auto,Completed,N/A,10.6,193.6,5,5
+RAP1191,2026-06-29,16:50:00,Delhi,Bike,Completed,N/A,3.4,59.8,4,4
+RAP1192,2026-04-03,14:23:00,Mumbai,Auto,Completed,N/A,11.6,202.6,2,4
+RAP1193,2026-05-03,14:49:00,Mumbai,Auto,Completed,N/A,17.5,315.0,2,4
+RAP1194,2026-05-13,10:56:00,Chennai,Auto,Completed,N/A,17.4,306.4,4,5
+RAP1195,2026-02-01,14:19:00,Hyderabad,Bike,Cancelled by Driver,Change of Mind,6.2,0.0,,
+RAP1196,2026-05-13,19:54:00,Bangalore,Bike,Completed,N/A,7.1,104.2,5,5
+RAP1197,2026-01-24,13:10:00,Chennai,Cab,Completed,N/A,20.8,495.6,5,4
+RAP1198,2026-05-25,04:55:00,Bangalore,Bike,Cancelled by Driver,High Demand Pricing,5.1,0.0,,
+RAP1199,2026-02-23,17:26:00,Chennai,Auto,Completed,N/A,11.8,212.8,5,4
+RAP1200,2026-03-04,18:43:00,Mumbai,Bike,Completed,N/A,1.8,50.6,4,4
+RAP1201,2026-03-29,15:20:00,Delhi,Auto,Cancelled by Customer,Vehicle Breakdown,3.3,0.0,,
+RAP1202,2026-04-05,13:06:00,Delhi,Bike,Completed,N/A,6.1,92.2,2,4
+RAP1203,2026-04-09,19:26:00,Hyderabad,Cab,Cancelled by Driver,Address Issue,14.1,0.0,,
+RAP1204,2026-03-22,08:10:00,Mumbai,Cab,Completed,N/A,26.7,617.4,1,5
+RAP1205,2026-05-10,12:15:00,Hyderabad,Auto,Completed,N/A,6.1,131.6,5,5
+RAP1206,2026-05-01,09:00:00,Bangalore,Bike,Cancelled by Customer,Address Issue,11.8,0.0,,
+RAP1207,2026-04-04,05:03:00,Chennai,Auto,Completed,N/A,6.3,127.8,4,5
+RAP1208,2026-03-13,18:39:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,6.5,0.0,,
+RAP1209,2026-03-28,14:23:00,Hyderabad,Bike,Completed,N/A,6.6,95.2,1,5
+RAP1210,2026-05-02,14:09:00,Chennai,Cab,Completed,N/A,28.1,643.2,3,5
+RAP1211,2026-03-18,15:32:00,Chennai,Bike,Completed,N/A,4.4,67.8,4,5
+RAP1212,2026-04-17,15:50:00,Bangalore,Auto,Completed,N/A,12.3,235.8,5,4
+RAP1213,2026-01-14,15:10:00,Chennai,Auto,Completed,N/A,15.4,265.4,5,4
+RAP1214,2026-05-27,20:07:00,Hyderabad,Bike,Completed,N/A,2.8,70.6,4,5
+RAP1215,2026-06-06,20:55:00,Bangalore,Auto,Completed,N/A,10.8,208.8,4,4
+RAP1216,2026-02-14,12:34:00,Delhi,Bike,Completed,N/A,10.6,163.2,5,5
+RAP1217,2026-06-06,13:15:00,Delhi,Auto,Completed,N/A,17.6,305.6,5,5
+RAP1218,2026-06-26,16:20:00,Mumbai,Bike,Cancelled by Driver,Address Issue,5.4,0.0,,
+RAP1219,2026-05-27,16:24:00,Mumbai,Auto,Cancelled by Driver,Change of Mind,5.4,0.0,,
+RAP1220,2026-03-15,21:05:00,Delhi,Cab,Completed,N/A,23.2,531.4,4,5
+RAP1221,2026-05-24,16:08:00,Bangalore,Auto,Completed,N/A,5.5,124.0,5,4
+RAP1222,2026-03-01,05:26:00,Delhi,Auto,Completed,N/A,14.2,242.2,5,5
+RAP1223,2026-02-10,11:59:00,Mumbai,Bike,Completed,N/A,11.6,164.2,4,3
+RAP1224,2026-01-23,16:14:00,Chennai,Auto,Cancelled by Customer,Driver Delayed,13.8,0.0,,
+RAP1225,2026-02-14,11:53:00,Hyderabad,Cab,Completed,N/A,25.6,603.2,4,5
+RAP1226,2026-03-16,19:00:00,Delhi,Auto,Completed,N/A,17.7,307.2,4,5
+RAP1227,2026-05-15,13:08:00,Chennai,Bike,Completed,N/A,2.4,48.8,5,5
+RAP1228,2026-02-17,01:21:00,Delhi,Auto,Cancelled by Customer,Change of Mind,9.7,0.0,,
+RAP1229,2026-06-13,19:52:00,Mumbai,Bike,Completed,N/A,8.4,120.8,5,4
+RAP1230,2026-03-05,00:24:00,Hyderabad,Bike,Completed,N/A,4.8,90.6,5,1
+RAP1231,2026-06-17,10:15:00,Bangalore,Auto,Completed,N/A,4.1,101.6,4,5
+RAP1232,2026-06-30,17:44:00,Bangalore,Auto,Cancelled by Driver,Address Issue,9.8,0.0,,
+RAP1233,2026-02-26,21:30:00,Hyderabad,Bike,Cancelled by Driver,Address Issue,7.1,0.0,,
+RAP1234,2026-05-21,19:48:00,Chennai,Auto,Cancelled by Customer,Change of Mind,10.7,0.0,,
+RAP1235,2026-06-02,19:05:00,Chennai,Bike,Completed,N/A,2.0,57.0,3,5
+RAP1236,2026-05-10,08:34:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,3.1,0.0,,
+RAP1237,2026-02-22,17:31:00,Bangalore,Cab,Completed,N/A,4.5,118.0,4,4
+RAP1238,2026-01-15,14:43:00,Delhi,Auto,Completed,N/A,15.0,278.0,4,3
+RAP1239,2026-04-19,10:04:00,Chennai,Cab,Cancelled by Driver,Driver Delayed,14.8,0.0,,
+RAP1240,2026-05-01,03:26:00,Hyderabad,Auto,Cancelled by Customer,Vehicle Breakdown,6.6,0.0,,
+RAP1241,2026-04-08,12:58:00,Mumbai,Bike,Completed,N/A,8.3,131.6,3,5
+RAP1242,2026-01-31,07:34:00,Mumbai,Bike,Completed,N/A,3.6,58.2,5,5
+RAP1243,2026-04-29,16:34:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,7.7,0.0,,
+RAP1244,2026-02-09,09:59:00,Bangalore,Bike,Completed,N/A,7.8,108.6,4,3
+RAP1245,2026-06-02,03:38:00,Bangalore,Bike,Completed,N/A,5.9,102.8,4,5
+RAP1246,2026-01-15,07:18:00,Hyderabad,Auto,Completed,N/A,6.8,142.8,5,5
+RAP1247,2026-03-02,09:09:00,Chennai,Bike,Completed,N/A,1.9,55.8,5,5
+RAP1248,2026-06-10,16:35:00,Mumbai,Bike,Completed,N/A,8.1,124.2,5,4
+RAP1249,2026-04-17,11:19:00,Mumbai,Bike,Completed,N/A,3.8,67.6,4,5
+RAP1250,2026-04-29,20:35:00,Mumbai,Cab,Completed,N/A,6.6,167.2,4,4
+RAP1251,2026-01-21,20:54:00,Delhi,Bike,Completed,N/A,3.3,62.6,4,5
+RAP1252,2026-01-11,19:12:00,Chennai,Auto,Completed,N/A,9.4,175.4,4,5
+RAP1253,2026-02-24,20:47:00,Bangalore,Auto,Cancelled by Customer,Change of Mind,10.9,0.0,,
+RAP1254,2026-06-30,08:58:00,Hyderabad,Auto,Cancelled by Customer,Vehicle Breakdown,7.8,0.0,,
+RAP1255,2026-06-16,10:16:00,Delhi,Bike,Completed,N/A,2.3,65.6,4,5
+RAP1256,2026-02-22,10:26:00,Bangalore,Auto,Completed,N/A,3.9,85.4,5,5
+RAP1257,2026-04-17,09:12:00,Delhi,Bike,Completed,N/A,3.9,78.8,5,5
+RAP1258,2026-03-07,17:31:00,Mumbai,Bike,Completed,N/A,5.0,79.0,5,4
+RAP1259,2026-05-19,22:03:00,Chennai,Bike,Cancelled by Customer,Driver Delayed,11.8,0.0,,
+RAP1260,2026-04-16,07:40:00,Hyderabad,Bike,Completed,N/A,3.6,72.2,4,5
+RAP1261,2026-06-20,20:58:00,Mumbai,Auto,Completed,N/A,10.3,192.8,1,5
+RAP1262,2026-03-12,14:18:00,Bangalore,Bike,Completed,N/A,5.9,90.8,3,3
+RAP1263,2026-02-08,08:39:00,Chennai,Bike,Completed,N/A,9.8,134.6,4,4
+RAP1264,2026-05-25,08:44:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,10.3,0.0,,
+RAP1265,2026-06-16,17:05:00,Mumbai,Bike,Completed,N/A,1.8,36.6,5,3
+RAP1266,2026-04-22,16:21:00,Chennai,Cab,Cancelled by Driver,High Demand Pricing,13.9,0.0,,
+RAP1267,2026-02-28,08:55:00,Chennai,Bike,Completed,N/A,2.0,47.0,5,5
+RAP1268,2026-01-09,07:54:00,Delhi,Bike,Completed,N/A,2.8,70.6,5,5
+RAP1269,2026-03-18,07:15:00,Chennai,Auto,Completed,N/A,16.3,285.8,4,5
+RAP1270,2026-06-26,17:32:00,Delhi,Bike,Completed,N/A,10.3,148.6,5,5
+RAP1271,2026-06-02,11:49:00,Delhi,Bike,Completed,N/A,11.9,172.8,4,5
+RAP1272,2026-04-07,12:43:00,Chennai,Auto,Completed,N/A,11.7,227.2,4,3
+RAP1273,2026-03-10,07:45:00,Hyderabad,Auto,Completed,N/A,3.3,67.8,5,4
+RAP1274,2026-03-11,06:05:00,Hyderabad,Bike,Completed,N/A,6.7,98.4,1,4
+RAP1275,2026-01-24,15:50:00,Delhi,Cab,Completed,N/A,14.2,351.4,2,5
+RAP1276,2026-03-04,15:10:00,Mumbai,Bike,Completed,N/A,4.1,68.2,2,4
+RAP1277,2026-04-18,09:50:00,Bangalore,Bike,Cancelled by Driver,Vehicle Breakdown,9.5,0.0,,
+RAP1278,2026-02-20,12:08:00,Delhi,Bike,Completed,N/A,10.3,150.6,5,4
+RAP1279,2026-03-27,11:52:00,Chennai,Bike,Completed,N/A,11.4,157.8,4,4
+RAP1280,2026-04-12,21:18:00,Mumbai,Cab,Cancelled by Customer,Address Issue,6.6,0.0,,
+RAP1281,2026-04-11,10:59:00,Chennai,Bike,Cancelled by Driver,Change of Mind,10.7,0.0,,
+RAP1282,2026-05-21,03:46:00,Mumbai,Cab,Completed,N/A,24.5,576.0,2,5
+RAP1283,2026-04-15,16:08:00,Delhi,Bike,Completed,N/A,8.9,146.8,4,4
+RAP1284,2026-06-03,13:25:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,8.8,0.0,,
+RAP1285,2026-04-03,16:51:00,Chennai,Auto,Cancelled by Driver,Driver Delayed,11.9,0.0,,
+RAP1286,2026-06-18,16:10:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,14.6,0.0,,
+RAP1287,2026-03-26,21:27:00,Bangalore,Bike,Completed,N/A,6.7,111.4,5,5
+RAP1288,2026-02-26,12:25:00,Mumbai,Auto,Completed,N/A,9.8,182.8,5,4
+RAP1289,2026-03-17,11:05:00,Bangalore,Auto,Completed,N/A,7.2,140.2,4,4
+RAP1290,2026-05-04,10:06:00,Mumbai,Auto,Completed,N/A,2.6,57.6,5,3
+RAP1291,2026-03-29,16:43:00,Hyderabad,Cab,Completed,N/A,16.9,403.8,3,5
+RAP1292,2026-04-29,08:25:00,Hyderabad,Bike,Completed,N/A,5.5,104.0,5,4
+RAP1293,2026-06-01,11:00:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,9.3,0.0,,
+RAP1294,2026-05-18,08:20:00,Hyderabad,Bike,Completed,N/A,10.5,157.0,5,4
+RAP1295,2026-04-10,15:37:00,Bangalore,Bike,Cancelled by Customer,High Demand Pricing,3.8,0.0,,
+RAP1296,2026-06-22,16:19:00,Chennai,Auto,Completed,N/A,6.7,129.2,4,4
+RAP1297,2026-06-27,07:24:00,Mumbai,Auto,Completed,N/A,8.5,166.0,5,5
+RAP1298,2026-06-15,20:11:00,Chennai,Bike,Completed,N/A,3.2,67.4,5,5
+RAP1299,2026-01-03,13:12:00,Mumbai,Cab,Completed,N/A,16.4,396.8,4,5
+RAP1300,2026-04-24,13:05:00,Chennai,Bike,Cancelled by Customer,Address Issue,1.9,0.0,,
+RAP1301,2026-02-27,14:10:00,Mumbai,Auto,Cancelled by Customer,Vehicle Breakdown,8.9,0.0,,
+RAP1302,2026-01-29,15:17:00,Chennai,Auto,Completed,N/A,15.1,257.6,5,4
+RAP1303,2026-02-25,22:06:00,Hyderabad,Bike,Cancelled by Driver,Vehicle Breakdown,5.0,0.0,,
+RAP1304,2026-01-23,12:07:00,Hyderabad,Bike,Completed,N/A,8.6,140.2,5,4
+RAP1305,2026-06-07,07:13:00,Hyderabad,Auto,Completed,N/A,10.3,198.8,4,4
+RAP1306,2026-06-30,09:36:00,Delhi,Cab,Completed,N/A,27.3,618.6,3,5
+RAP1307,2026-04-16,20:17:00,Hyderabad,Auto,Completed,N/A,3.9,87.4,5,5
+RAP1308,2026-06-23,11:09:00,Chennai,Auto,Completed,N/A,7.7,140.2,5,5
+RAP1309,2026-01-24,11:47:00,Delhi,Auto,Cancelled by Customer,Vehicle Breakdown,14.3,0.0,,
+RAP1310,2026-03-25,15:55:00,Bangalore,Auto,Completed,N/A,12.5,226.0,5,5
+RAP1311,2026-04-12,08:27:00,Hyderabad,Bike,Completed,N/A,4.3,83.6,5,5
+RAP1312,2026-05-05,17:57:00,Bangalore,Bike,Completed,N/A,10.2,137.4,3,5
+RAP1313,2026-04-23,12:27:00,Hyderabad,Cab,Cancelled by Driver,Address Issue,3.6,0.0,,
+RAP1314,2026-03-12,06:23:00,Delhi,Bike,Completed,N/A,8.2,114.4,4,4
+RAP1315,2026-06-29,17:27:00,Bangalore,Auto,Completed,N/A,9.4,169.4,5,5
+RAP1316,2026-04-24,01:44:00,Delhi,Auto,Cancelled by Driver,Vehicle Breakdown,10.9,0.0,,
+RAP1317,2026-05-03,06:24:00,Bangalore,Auto,Completed,N/A,6.7,131.2,3,5
+RAP1318,2026-02-04,16:43:00,Hyderabad,Bike,Completed,N/A,7.8,113.6,4,5
+RAP1319,2026-06-10,17:58:00,Mumbai,Auto,Completed,N/A,5.1,99.6,3,3
+RAP1320,2026-04-09,10:27:00,Delhi,Auto,Completed,N/A,12.1,215.6,5,5
+RAP1321,2026-06-05,09:44:00,Bangalore,Auto,Completed,N/A,6.5,135.0,5,4
+RAP1322,2026-04-11,09:03:00,Hyderabad,Bike,Completed,N/A,6.6,113.2,2,5
+RAP1323,2026-01-04,22:59:00,Delhi,Bike,Cancelled by Customer,High Demand Pricing,7.2,0.0,,
+RAP1324,2026-05-20,16:48:00,Mumbai,Cab,Cancelled by Customer,Driver Delayed,9.4,0.0,,
+RAP1325,2026-01-04,08:02:00,Bangalore,Cab,Completed,N/A,10.7,272.4,4,4
+RAP1326,2026-06-29,11:40:00,Chennai,Bike,Completed,N/A,2.1,42.2,4,4
+RAP1327,2026-02-09,14:25:00,Chennai,Auto,Cancelled by Customer,Driver Delayed,5.7,0.0,,
+RAP1328,2026-04-22,17:54:00,Hyderabad,Bike,Completed,N/A,5.9,99.8,5,3
+RAP1329,2026-06-20,17:47:00,Hyderabad,Bike,Completed,N/A,8.8,125.6,4,4
+RAP1330,2026-05-13,17:46:00,Delhi,Bike,Completed,N/A,9.6,138.2,5,3
+RAP1331,2026-01-08,09:27:00,Delhi,Bike,Completed,N/A,11.7,175.4,2,4
+RAP1332,2026-04-03,05:54:00,Chennai,Bike,Completed,N/A,9.6,148.2,5,3
+RAP1333,2026-05-11,00:54:00,Bangalore,Bike,Completed,N/A,5.3,82.6,3,5
+RAP1334,2026-01-10,14:58:00,Mumbai,Bike,Completed,N/A,11.1,158.2,4,3
+RAP1335,2026-04-06,07:43:00,Bangalore,Bike,Cancelled by Customer,Driver Delayed,14.4,0.0,,
+RAP1336,2026-01-18,19:55:00,Delhi,Auto,Completed,N/A,2.9,75.4,1,4
+RAP1337,2026-05-25,17:47:00,Chennai,Bike,Completed,N/A,11.7,179.4,5,5
+RAP1338,2026-05-20,17:15:00,Hyderabad,Bike,Completed,N/A,3.7,70.4,5,5
+RAP1339,2026-01-03,21:00:00,Mumbai,Auto,Completed,N/A,3.2,82.2,5,4
+RAP1340,2026-01-16,21:09:00,Delhi,Bike,Cancelled by Driver,High Demand Pricing,7.1,0.0,,
+RAP1341,2026-04-06,12:47:00,Bangalore,Auto,Completed,N/A,12.0,219.0,2,5
+RAP1342,2026-04-22,16:08:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,11.0,0.0,,
+RAP1343,2026-03-25,09:17:00,Hyderabad,Bike,Completed,N/A,9.6,148.2,3,3
+RAP1344,2026-04-26,12:26:00,Bangalore,Bike,Cancelled by Driver,Change of Mind,7.6,0.0,,
+RAP1345,2026-04-29,08:07:00,Bangalore,Bike,Completed,N/A,10.1,158.2,5,4
+RAP1346,2026-03-25,07:45:00,Hyderabad,Cab,Completed,N/A,4.3,118.6,4,5
+RAP1347,2026-01-08,21:54:00,Mumbai,Auto,Completed,N/A,3.1,67.6,5,4
+RAP1348,2026-01-04,06:49:00,Hyderabad,Bike,Cancelled by Customer,Address Issue,10.8,0.0,,
+RAP1349,2026-06-15,06:37:00,Delhi,Cab,Completed,N/A,29.9,678.8,5,4
+RAP1350,2026-02-02,06:54:00,Delhi,Bike,Cancelled by Driver,Driver Delayed,3.8,0.0,,
+RAP1351,2026-05-27,12:46:00,Mumbai,Bike,Completed,N/A,5.8,95.6,4,4
+RAP1352,2026-03-13,12:09:00,Bangalore,Auto,Completed,N/A,12.2,225.2,4,5
+RAP1353,2026-01-16,06:24:00,Hyderabad,Bike,Completed,N/A,9.8,139.6,5,5
+RAP1354,2026-01-05,22:50:00,Delhi,Bike,Cancelled by Customer,Address Issue,13.8,0.0,,
+RAP1355,2026-05-09,09:17:00,Hyderabad,Bike,Completed,N/A,1.5,58.0,5,3
+RAP1356,2026-05-01,14:49:00,Chennai,Cab,Cancelled by Driver,Driver Delayed,4.8,0.0,,
+RAP1357,2026-03-03,08:52:00,Bangalore,Auto,Cancelled by Driver,High Demand Pricing,12.9,0.0,,
+RAP1358,2026-04-10,10:53:00,Hyderabad,Bike,Completed,N/A,9.9,155.8,4,5
+RAP1359,2026-06-30,16:36:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,8.8,0.0,,
+RAP1360,2026-02-14,13:05:00,Bangalore,Bike,Completed,N/A,6.9,97.8,4,5
+RAP1361,2026-02-03,10:11:00,Delhi,Bike,Completed,N/A,8.8,124.6,5,5
+RAP1362,2026-04-04,21:23:00,Mumbai,Auto,Completed,N/A,6.8,128.8,5,4
+RAP1363,2026-06-13,21:41:00,Delhi,Bike,Cancelled by Driver,High Demand Pricing,12.1,0.0,,
+RAP1364,2026-02-27,16:52:00,Hyderabad,Bike,Completed,N/A,4.4,72.8,5,5
+RAP1365,2026-05-27,11:49:00,Chennai,Bike,Completed,N/A,11.1,167.2,4,5
+RAP1366,2026-05-08,07:47:00,Bangalore,Bike,Cancelled by Driver,Change of Mind,10.1,0.0,,
+RAP1367,2026-01-23,18:42:00,Delhi,Bike,Completed,N/A,3.9,63.8,4,5
+RAP1368,2026-01-01,05:28:00,Mumbai,Cab,Cancelled by Customer,Vehicle Breakdown,13.4,0.0,,
+RAP1369,2026-03-31,14:06:00,Mumbai,Auto,Completed,N/A,14.0,246.0,3,3
+RAP1370,2026-01-09,09:20:00,Delhi,Cab,Completed,N/A,7.6,194.2,3,3
+RAP1371,2026-01-24,10:39:00,Mumbai,Auto,Completed,N/A,12.3,230.8,5,4
+RAP1372,2026-01-26,09:12:00,Mumbai,Auto,Completed,N/A,13.5,239.0,5,4
+RAP1373,2026-01-25,05:36:00,Chennai,Auto,Completed,N/A,7.5,148.0,2,5
+RAP1374,2026-06-10,15:12:00,Bangalore,Bike,Completed,N/A,4.4,69.8,4,3
+RAP1375,2026-04-12,12:57:00,Delhi,Bike,Completed,N/A,3.2,65.4,4,4
+RAP1376,2026-03-09,12:16:00,Hyderabad,Auto,Completed,N/A,4.0,101.0,5,3
+RAP1377,2026-03-30,18:26:00,Chennai,Bike,Completed,N/A,5.4,95.8,4,5
+RAP1378,2026-05-02,15:15:00,Mumbai,Bike,Completed,N/A,10.4,140.8,4,5
+RAP1379,2026-05-27,16:39:00,Hyderabad,Bike,Cancelled by Customer,Change of Mind,14.3,0.0,,
+RAP1380,2026-02-12,21:51:00,Hyderabad,Bike,Completed,N/A,11.9,170.8,4,5
+RAP1381,2026-02-07,18:16:00,Delhi,Cab,Cancelled by Driver,Driver Delayed,2.7,0.0,,
+RAP1382,2026-05-23,11:20:00,Delhi,Bike,Cancelled by Driver,Driver Delayed,12.1,0.0,,
+RAP1383,2026-06-09,15:50:00,Mumbai,Bike,Completed,N/A,7.3,120.6,5,5
+RAP1384,2026-01-28,14:06:00,Delhi,Cab,Cancelled by Customer,Vehicle Breakdown,5.1,0.0,,
+RAP1385,2026-06-17,13:38:00,Mumbai,Bike,Completed,N/A,2.8,67.6,5,4
+RAP1386,2026-04-12,19:21:00,Hyderabad,Bike,Completed,N/A,4.1,75.2,1,5
+RAP1387,2026-03-19,09:53:00,Mumbai,Cab,Completed,N/A,29.3,666.6,3,5
+RAP1388,2026-04-24,17:20:00,Delhi,Auto,Completed,N/A,3.0,77.0,4,5
+RAP1389,2026-05-05,17:55:00,Delhi,Auto,Completed,N/A,4.1,89.6,5,4
+RAP1390,2026-05-15,19:01:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,4.9,0.0,,
+RAP1391,2026-04-27,05:23:00,Hyderabad,Bike,Cancelled by Customer,High Demand Pricing,6.9,0.0,,
+RAP1392,2026-02-01,16:15:00,Delhi,Bike,Completed,N/A,11.6,169.2,5,4
+RAP1393,2026-02-11,18:16:00,Bangalore,Bike,Completed,N/A,3.0,69.0,5,4
+RAP1394,2026-02-26,16:43:00,Hyderabad,Bike,Completed,N/A,1.4,55.8,5,5
+RAP1395,2026-05-02,19:41:00,Hyderabad,Auto,Completed,N/A,5.7,131.2,5,5
+RAP1396,2026-06-14,09:57:00,Mumbai,Cab,Completed,N/A,8.9,219.8,5,5
+RAP1397,2026-04-12,15:00:00,Chennai,Cab,Cancelled by Driver,Address Issue,9.1,0.0,,
+RAP1398,2026-06-02,15:19:00,Bangalore,Bike,Completed,N/A,4.2,75.4,5,4
+RAP1399,2026-06-16,09:09:00,Chennai,Auto,Cancelled by Customer,High Demand Pricing,7.0,0.0,,
+RAP1400,2026-03-23,16:46:00,Bangalore,Auto,Cancelled by Driver,Address Issue,13.7,0.0,,
+RAP1401,2026-04-14,11:02:00,Chennai,Auto,Completed,N/A,4.6,111.6,5,5
+RAP1402,2026-06-13,17:58:00,Delhi,Bike,Cancelled by Customer,High Demand Pricing,3.9,0.0,,
+RAP1403,2026-01-25,12:47:00,Delhi,Auto,Completed,N/A,16.6,301.6,5,5
+RAP1404,2026-02-26,10:47:00,Delhi,Bike,Cancelled by Customer,Address Issue,5.0,0.0,,
+RAP1405,2026-03-17,12:07:00,Mumbai,Bike,Completed,N/A,7.5,124.0,2,5
+RAP1406,2026-05-09,07:43:00,Mumbai,Bike,Completed,N/A,10.6,146.2,3,4
+RAP1407,2026-04-15,22:57:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,12.0,0.0,,
+RAP1408,2026-05-05,09:11:00,Delhi,Auto,Completed,N/A,6.0,135.0,5,5
+RAP1409,2026-02-10,13:48:00,Bangalore,Bike,Completed,N/A,5.8,97.6,5,4
+RAP1410,2026-01-10,14:46:00,Delhi,Cab,Cancelled by Customer,High Demand Pricing,4.1,0.0,,
+RAP1411,2026-06-23,00:46:00,Hyderabad,Bike,Cancelled by Customer,Address Issue,3.2,0.0,,
+RAP1412,2026-04-09,13:19:00,Hyderabad,Bike,Completed,N/A,11.4,165.8,5,5
+RAP1413,2026-03-28,12:43:00,Hyderabad,Bike,Cancelled by Driver,Address Issue,11.6,0.0,,
+RAP1414,2026-02-12,20:58:00,Mumbai,Bike,Completed,N/A,11.8,162.6,5,5
+RAP1415,2026-02-13,07:45:00,Bangalore,Bike,Completed,N/A,9.5,148.0,1,5
+RAP1416,2026-06-19,07:53:00,Bangalore,Bike,Completed,N/A,6.0,90.0,4,4
+RAP1417,2026-02-09,08:43:00,Bangalore,Bike,Completed,N/A,8.4,123.8,5,5
+RAP1418,2026-04-18,18:06:00,Chennai,Auto,Completed,N/A,3.4,72.4,4,5
+RAP1419,2026-03-09,18:12:00,Delhi,Auto,Completed,N/A,2.2,65.2,5,5
+RAP1420,2026-05-04,09:00:00,Bangalore,Auto,Cancelled by Driver,High Demand Pricing,10.5,0.0,,
+RAP1421,2026-02-08,21:49:00,Chennai,Bike,Completed,N/A,11.0,167.0,4,5
+RAP1422,2026-03-17,08:03:00,Bangalore,Auto,Cancelled by Customer,Address Issue,6.4,0.0,,
+RAP1423,2026-06-23,09:47:00,Bangalore,Bike,Cancelled by Customer,Driver Delayed,1.6,0.0,,
+RAP1424,2026-02-05,16:10:00,Delhi,Bike,Completed,N/A,7.9,132.8,2,5
+RAP1425,2026-02-16,07:25:00,Mumbai,Bike,Completed,N/A,10.4,164.8,4,5
+RAP1426,2026-02-12,07:44:00,Bangalore,Cab,Cancelled by Customer,Driver Delayed,7.1,0.0,,
+RAP1427,2026-06-01,13:36:00,Mumbai,Bike,Completed,N/A,5.1,76.2,5,5
+RAP1428,2026-02-03,13:31:00,Bangalore,Cab,Completed,N/A,4.7,138.4,4,5
+RAP1429,2026-06-23,14:47:00,Chennai,Auto,Completed,N/A,17.3,301.8,4,5
+RAP1430,2026-06-08,06:42:00,Hyderabad,Bike,Completed,N/A,8.1,116.2,5,5
+RAP1431,2026-06-06,05:41:00,Hyderabad,Bike,Completed,N/A,6.6,99.2,2,4
+RAP1432,2026-03-03,09:17:00,Bangalore,Bike,Completed,N/A,5.3,85.6,2,4
+RAP1433,2026-05-27,12:54:00,Mumbai,Bike,Completed,N/A,6.6,114.2,1,4
+RAP1434,2026-01-10,14:00:00,Bangalore,Auto,Cancelled by Driver,Address Issue,13.5,0.0,,
+RAP1435,2026-05-24,08:42:00,Mumbai,Cab,Completed,N/A,4.5,121.0,5,4
+RAP1436,2026-06-08,15:45:00,Delhi,Auto,Completed,N/A,14.0,246.0,1,4
+RAP1437,2026-06-12,21:18:00,Chennai,Bike,Completed,N/A,1.7,40.4,4,5
+RAP1438,2026-04-15,07:39:00,Hyderabad,Bike,Cancelled by Driver,Vehicle Breakdown,4.4,0.0,,
+RAP1439,2026-02-18,17:06:00,Mumbai,Bike,Completed,N/A,8.5,120.0,5,4
+RAP1440,2026-06-18,15:32:00,Hyderabad,Cab,Completed,N/A,22.9,535.8,5,5
+RAP1441,2026-05-04,20:49:00,Hyderabad,Auto,Completed,N/A,15.0,258.0,4,5
+RAP1442,2026-03-24,13:24:00,Mumbai,Cab,Cancelled by Driver,Change of Mind,5.2,0.0,,
+RAP1443,2026-03-29,21:28:00,Hyderabad,Bike,Completed,N/A,10.8,160.6,4,5
+RAP1444,2026-03-22,17:59:00,Chennai,Auto,Completed,N/A,11.8,212.8,5,5
+RAP1445,2026-02-03,22:41:00,Hyderabad,Bike,Completed,N/A,4.7,74.4,5,5
+RAP1446,2026-05-30,15:42:00,Mumbai,Auto,Cancelled by Customer,High Demand Pricing,5.4,0.0,,
+RAP1447,2026-04-19,18:33:00,Bangalore,Bike,Completed,N/A,8.4,121.8,4,5
+RAP1448,2026-03-15,16:09:00,Bangalore,Auto,Completed,N/A,13.9,238.4,4,4
+RAP1449,2026-06-07,19:47:00,Chennai,Cab,Completed,N/A,18.2,422.4,4,5
+RAP1450,2026-06-28,09:42:00,Bangalore,Cab,Completed,N/A,28.8,669.6,4,5
+RAP1451,2026-01-04,17:12:00,Chennai,Cab,Cancelled by Customer,Vehicle Breakdown,12.7,0.0,,
+RAP1452,2026-06-12,16:41:00,Delhi,Auto,Completed,N/A,11.5,223.0,5,4
+RAP1453,2026-04-25,07:43:00,Bangalore,Bike,Completed,N/A,6.7,107.4,1,4
+RAP1454,2026-03-09,07:37:00,Delhi,Bike,Completed,N/A,11.3,151.6,3,4
+RAP1455,2026-01-14,17:40:00,Chennai,Auto,Completed,N/A,14.5,264.0,4,5
+RAP1456,2026-03-23,14:11:00,Chennai,Bike,Completed,N/A,5.7,100.4,4,4
+RAP1457,2026-02-24,16:21:00,Delhi,Bike,Cancelled by Driver,High Demand Pricing,8.7,0.0,,
+RAP1458,2026-05-24,18:41:00,Bangalore,Bike,Completed,N/A,3.8,80.6,5,5
+RAP1459,2026-01-11,16:20:00,Mumbai,Cab,Cancelled by Driver,Vehicle Breakdown,5.0,0.0,,
+RAP1460,2026-03-14,02:33:00,Delhi,Bike,Completed,N/A,6.5,102.0,5,4
+RAP1461,2026-05-12,06:06:00,Hyderabad,Cab,Cancelled by Customer,High Demand Pricing,1.6,0.0,,
+RAP1462,2026-01-17,08:40:00,Hyderabad,Cab,Completed,N/A,5.8,159.6,5,5
+RAP1463,2026-04-22,16:04:00,Hyderabad,Bike,Completed,N/A,1.6,36.2,2,5
+RAP1464,2026-05-23,06:52:00,Hyderabad,Cab,Completed,N/A,15.2,361.4,4,1
+RAP1465,2026-06-22,07:00:00,Chennai,Bike,Completed,N/A,1.7,37.4,4,5
+RAP1466,2026-03-16,17:19:00,Chennai,Bike,Cancelled by Customer,Vehicle Breakdown,6.6,0.0,,
+RAP1467,2026-06-19,03:10:00,Chennai,Bike,Completed,N/A,9.8,149.6,4,5
+RAP1468,2026-03-18,16:58:00,Delhi,Cab,Completed,N/A,26.6,604.2,3,1
+RAP1469,2026-06-02,11:35:00,Bangalore,Bike,Completed,N/A,11.0,158.0,4,5
+RAP1470,2026-05-12,07:11:00,Hyderabad,Auto,Completed,N/A,3.4,90.4,5,5
+RAP1471,2026-05-21,12:35:00,Bangalore,Bike,Completed,N/A,2.3,65.6,5,5
+RAP1472,2026-04-02,07:41:00,Hyderabad,Bike,Completed,N/A,10.9,155.8,4,4
+RAP1473,2026-06-18,09:37:00,Hyderabad,Auto,Completed,N/A,6.7,135.2,3,4
+RAP1474,2026-02-26,17:41:00,Mumbai,Bike,Completed,N/A,8.5,127.0,5,4
+RAP1475,2026-04-02,17:31:00,Chennai,Bike,Completed,N/A,2.1,48.2,5,4
+RAP1476,2026-05-18,08:46:00,Bangalore,Auto,Cancelled by Customer,High Demand Pricing,10.0,0.0,,
+RAP1477,2026-05-29,15:49:00,Chennai,Bike,Completed,N/A,4.0,80.0,4,5
+RAP1478,2026-04-04,11:57:00,Chennai,Auto,Completed,N/A,9.2,178.2,2,4
+RAP1479,2026-01-03,16:54:00,Chennai,Auto,Cancelled by Customer,Change of Mind,7.5,0.0,,
+RAP1480,2026-02-15,14:36:00,Hyderabad,Auto,Completed,N/A,7.4,140.4,5,4
+RAP1481,2026-03-09,10:02:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,7.8,0.0,,
+RAP1482,2026-04-27,19:02:00,Delhi,Bike,Cancelled by Driver,Address Issue,12.8,0.0,,
+RAP1483,2026-03-09,15:36:00,Hyderabad,Bike,Completed,N/A,7.5,107.0,4,4
+RAP1484,2026-02-27,13:22:00,Delhi,Bike,Completed,N/A,7.7,123.4,5,4
+RAP1485,2026-02-28,06:41:00,Delhi,Bike,Completed,N/A,5.1,98.2,5,5
+RAP1486,2026-04-17,18:46:00,Bangalore,Bike,Completed,N/A,3.5,62.0,5,4
+RAP1487,2026-03-04,05:36:00,Chennai,Bike,Completed,N/A,1.6,52.2,3,4
+RAP1488,2026-02-16,13:25:00,Chennai,Cab,Completed,N/A,26.7,625.4,5,4
+RAP1489,2026-01-22,08:38:00,Mumbai,Cab,Completed,N/A,25.4,592.8,3,5
+RAP1490,2026-02-16,15:32:00,Delhi,Bike,Completed,N/A,11.2,168.4,5,4
+RAP1491,2026-04-09,07:01:00,Hyderabad,Bike,Cancelled by Driver,Vehicle Breakdown,12.7,0.0,,
+RAP1492,2026-06-05,06:30:00,Chennai,Auto,Cancelled by Customer,High Demand Pricing,8.3,0.0,,
+RAP1493,2026-01-31,06:42:00,Hyderabad,Cab,Completed,N/A,3.0,105.0,5,4
+RAP1494,2026-04-18,10:02:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,12.2,0.0,,
+RAP1495,2026-04-08,10:51:00,Chennai,Bike,Completed,N/A,6.4,98.8,5,3
+RAP1496,2026-06-03,19:26:00,Delhi,Bike,Completed,N/A,9.7,149.4,4,5
+RAP1497,2026-04-07,16:44:00,Delhi,Bike,Completed,N/A,5.8,102.6,4,5
+RAP1498,2026-04-19,14:39:00,Delhi,Cab,Completed,N/A,8.5,219.0,5,4
+RAP1499,2026-04-05,14:30:00,Delhi,Cab,Completed,N/A,23.9,552.8,5,5
+RAP1500,2026-06-18,07:14:00,Mumbai,Auto,Cancelled by Driver,Driver Delayed,4.4,0.0,,
+RAP1501,2026-04-13,17:51:00,Chennai,Auto,Completed,N/A,2.4,65.4,5,1
+RAP1502,2026-01-24,18:30:00,Chennai,Bike,Completed,N/A,3.6,60.2,5,5
+RAP1503,2026-04-13,15:33:00,Delhi,Auto,Completed,N/A,17.1,293.6,5,4
+RAP1504,2026-02-21,18:59:00,Chennai,Bike,Completed,N/A,7.7,123.4,5,5
+RAP1505,2026-06-22,04:15:00,Bangalore,Cab,Completed,N/A,10.5,258.0,4,4
+RAP1506,2026-05-31,08:00:00,Bangalore,Cab,Completed,N/A,22.6,529.2,5,4
+RAP1507,2026-03-12,08:12:00,Mumbai,Cab,Completed,N/A,10.0,248.0,4,5
+RAP1508,2026-05-09,09:07:00,Chennai,Cab,Cancelled by Customer,High Demand Pricing,4.9,0.0,,
+RAP1509,2026-04-24,21:36:00,Mumbai,Auto,Cancelled by Customer,Vehicle Breakdown,10.7,0.0,,
+RAP1510,2026-05-31,18:30:00,Bangalore,Bike,Completed,N/A,9.7,138.4,5,4
+RAP1511,2026-03-22,11:22:00,Chennai,Bike,Completed,N/A,4.0,72.0,2,5
+RAP1512,2026-03-29,06:59:00,Hyderabad,Bike,Completed,N/A,10.9,153.8,3,5
+RAP1513,2026-02-18,13:12:00,Hyderabad,Auto,Cancelled by Customer,Change of Mind,4.6,0.0,,
+RAP1514,2026-03-05,18:22:00,Hyderabad,Auto,Completed,N/A,2.8,80.8,4,1
+RAP1515,2026-05-19,21:54:00,Mumbai,Bike,Completed,N/A,10.9,163.8,5,4
+RAP1516,2026-05-11,09:14:00,Chennai,Bike,Completed,N/A,5.8,101.6,1,4
+RAP1517,2026-06-25,17:29:00,Bangalore,Auto,Completed,N/A,12.9,221.4,5,4
+RAP1518,2026-01-26,09:39:00,Delhi,Bike,Completed,N/A,4.1,83.2,4,4
+RAP1519,2026-04-19,08:44:00,Delhi,Bike,Completed,N/A,6.1,106.2,3,5
+RAP1520,2026-02-28,18:46:00,Delhi,Auto,Completed,N/A,15.6,270.6,3,5
+RAP1521,2026-02-08,12:00:00,Hyderabad,Bike,Completed,N/A,10.8,164.6,4,5
+RAP1522,2026-05-05,09:35:00,Chennai,Bike,Completed,N/A,3.0,57.0,5,4
+RAP1523,2026-06-11,06:47:00,Delhi,Bike,Completed,N/A,7.2,126.4,4,1
+RAP1524,2026-02-01,10:43:00,Chennai,Bike,Completed,N/A,8.2,118.4,5,4
+RAP1525,2026-03-25,16:31:00,Mumbai,Cab,Completed,N/A,10.7,270.4,5,5
+RAP1526,2026-06-13,18:21:00,Mumbai,Auto,Completed,N/A,15.5,265.0,2,4
+RAP1527,2026-03-22,09:18:00,Delhi,Auto,Completed,N/A,16.1,296.6,5,4
+RAP1528,2026-05-31,14:28:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,11.3,0.0,,
+RAP1529,2026-06-19,08:47:00,Bangalore,Bike,Completed,N/A,2.2,56.4,4,2
+RAP1530,2026-04-12,14:05:00,Bangalore,Bike,Completed,N/A,8.3,126.6,4,4
+RAP1531,2026-03-14,12:08:00,Hyderabad,Bike,Completed,N/A,1.6,45.2,5,4
+RAP1532,2026-05-02,12:55:00,Chennai,Cab,Completed,N/A,6.6,182.2,4,5
+RAP1533,2026-04-27,16:40:00,Chennai,Bike,Completed,N/A,7.0,110.0,4,4
+RAP1534,2026-01-23,12:23:00,Mumbai,Bike,Completed,N/A,1.2,53.4,5,4
+RAP1535,2026-05-01,14:44:00,Mumbai,Cab,Completed,N/A,3.2,98.4,5,5
+RAP1536,2026-01-02,14:12:00,Mumbai,Cab,Completed,N/A,9.7,250.4,5,4
+RAP1537,2026-04-07,08:05:00,Mumbai,Auto,Completed,N/A,14.7,269.2,5,5
+RAP1538,2026-03-14,16:34:00,Delhi,Bike,Cancelled by Customer,Change of Mind,3.3,0.0,,
+RAP1539,2026-01-29,16:39:00,Mumbai,Bike,Completed,N/A,3.2,53.4,3,5
+RAP1540,2026-01-06,08:06:00,Delhi,Bike,Completed,N/A,9.1,131.2,2,1
+RAP1541,2026-02-25,10:19:00,Mumbai,Cab,Completed,N/A,24.4,561.8,2,5
+RAP1542,2026-02-07,05:49:00,Mumbai,Bike,Completed,N/A,3.3,62.6,5,5
+RAP1543,2026-02-01,22:45:00,Hyderabad,Bike,Cancelled by Driver,Change of Mind,11.5,0.0,,
+RAP1544,2026-01-09,08:47:00,Bangalore,Bike,Cancelled by Driver,Vehicle Breakdown,6.8,0.0,,
+RAP1545,2026-03-21,20:10:00,Bangalore,Auto,Completed,N/A,3.5,86.0,5,4
+RAP1546,2026-01-14,19:13:00,Bangalore,Bike,Completed,N/A,1.4,56.8,4,3
+RAP1547,2026-03-04,01:02:00,Chennai,Auto,Completed,N/A,11.3,206.8,5,4
+RAP1548,2026-05-08,06:39:00,Delhi,Cab,Cancelled by Driver,Driver Delayed,2.3,0.0,,
+RAP1549,2026-06-15,07:34:00,Bangalore,Bike,Completed,N/A,11.8,181.6,5,4
+RAP1550,2026-04-23,17:01:00,Mumbai,Bike,Completed,N/A,10.9,160.8,5,5
+RAP1551,2026-05-19,16:12:00,Chennai,Bike,Completed,N/A,9.1,132.2,5,5
+RAP1552,2026-05-22,07:33:00,Hyderabad,Bike,Cancelled by Customer,High Demand Pricing,6.5,0.0,,
+RAP1553,2026-01-01,17:32:00,Mumbai,Auto,Cancelled by Customer,High Demand Pricing,13.1,0.0,,
+RAP1554,2026-06-08,08:46:00,Bangalore,Auto,Completed,N/A,7.9,157.4,5,5
+RAP1555,2026-02-09,15:20:00,Mumbai,Auto,Completed,N/A,10.1,178.6,1,5
+RAP1556,2026-02-15,19:12:00,Bangalore,Bike,Completed,N/A,7.4,115.8,5,5
+RAP1557,2026-06-29,15:03:00,Delhi,Bike,Completed,N/A,1.3,36.6,5,5
+RAP1558,2026-01-21,12:40:00,Bangalore,Bike,Completed,N/A,10.8,155.6,5,3
+RAP1559,2026-06-07,08:02:00,Bangalore,Auto,Completed,N/A,5.1,112.6,2,5
+RAP1560,2026-05-17,10:12:00,Chennai,Auto,Completed,N/A,17.1,305.6,5,4
+RAP1561,2026-01-28,17:36:00,Delhi,Auto,Completed,N/A,8.5,154.0,3,4
+RAP1562,2026-04-13,13:42:00,Hyderabad,Bike,Completed,N/A,11.3,160.6,5,5
+RAP1563,2026-04-06,11:40:00,Mumbai,Auto,Completed,N/A,5.5,120.0,4,5
+RAP1564,2026-03-07,10:28:00,Mumbai,Cab,Completed,N/A,3.9,109.8,5,5
+RAP1565,2026-03-19,00:14:00,Hyderabad,Cab,Completed,N/A,25.2,591.4,5,5
+RAP1566,2026-05-11,14:59:00,Chennai,Bike,Completed,N/A,5.0,79.0,4,5
+RAP1567,2026-03-05,08:51:00,Delhi,Bike,Completed,N/A,11.1,171.2,2,4
+RAP1568,2026-05-04,07:52:00,Chennai,Auto,Completed,N/A,12.1,209.6,5,5
+RAP1569,2026-01-21,17:58:00,Delhi,Bike,Cancelled by Customer,Vehicle Breakdown,14.1,0.0,,
+RAP1570,2026-01-31,19:14:00,Chennai,Cab,Completed,N/A,20.1,458.2,4,2
+RAP1571,2026-05-19,14:20:00,Chennai,Auto,Completed,N/A,12.6,228.6,5,5
+RAP1572,2026-05-28,13:14:00,Mumbai,Bike,Completed,N/A,2.6,48.2,4,5
+RAP1573,2026-05-21,11:05:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,11.8,0.0,,
+RAP1574,2026-05-04,14:31:00,Mumbai,Auto,Completed,N/A,11.7,225.2,4,4
+RAP1575,2026-03-10,17:20:00,Chennai,Bike,Completed,N/A,5.8,95.6,3,4
+RAP1576,2026-06-17,02:19:00,Hyderabad,Cab,Completed,N/A,29.7,682.4,5,4
+RAP1577,2026-03-01,08:23:00,Hyderabad,Auto,Cancelled by Customer,Driver Delayed,11.5,0.0,,
+RAP1578,2026-03-04,21:59:00,Hyderabad,Cab,Cancelled by Customer,Driver Delayed,6.1,0.0,,
+RAP1579,2026-01-29,09:30:00,Bangalore,Bike,Completed,N/A,3.5,74.0,4,4
+RAP1580,2026-05-04,15:09:00,Bangalore,Bike,Cancelled by Driver,High Demand Pricing,2.1,0.0,,
+RAP1581,2026-02-13,05:12:00,Chennai,Bike,Completed,N/A,11.4,153.8,4,4
+RAP1582,2026-06-18,10:06:00,Bangalore,Bike,Cancelled by Customer,Vehicle Breakdown,4.6,0.0,,
+RAP1583,2026-04-08,13:45:00,Bangalore,Cab,Completed,N/A,19.1,437.2,3,5
+RAP1584,2026-04-28,14:45:00,Bangalore,Bike,Cancelled by Driver,Address Issue,6.0,0.0,,
+RAP1585,2026-04-11,17:01:00,Delhi,Auto,Completed,N/A,6.5,135.0,4,3
+RAP1586,2026-03-07,19:56:00,Bangalore,Cab,Cancelled by Driver,Change of Mind,3.5,0.0,,
+RAP1587,2026-04-11,16:05:00,Mumbai,Bike,Completed,N/A,10.6,163.2,4,4
+RAP1588,2026-02-09,11:19:00,Chennai,Bike,Completed,N/A,3.4,59.8,5,5
+RAP1589,2026-02-21,19:19:00,Chennai,Cab,Completed,N/A,27.5,644.0,3,5
+RAP1590,2026-02-10,09:35:00,Chennai,Cab,Completed,N/A,11.6,274.2,5,5
+RAP1591,2026-04-16,21:19:00,Mumbai,Auto,Cancelled by Customer,Address Issue,3.6,0.0,,
+RAP1592,2026-02-18,07:11:00,Bangalore,Auto,Completed,N/A,5.9,127.4,5,5
+RAP1593,2026-03-01,16:22:00,Bangalore,Auto,Completed,N/A,9.8,190.8,4,5
+RAP1594,2026-02-17,18:31:00,Mumbai,Bike,Completed,N/A,1.5,57.0,5,5
+RAP1595,2026-04-16,08:42:00,Hyderabad,Auto,Completed,N/A,16.8,297.8,5,4
+RAP1596,2026-03-25,19:56:00,Hyderabad,Bike,Cancelled by Customer,High Demand Pricing,11.4,0.0,,
+RAP1597,2026-04-08,17:25:00,Chennai,Cab,Completed,N/A,17.5,420.0,5,5
+RAP1598,2026-05-14,07:29:00,Bangalore,Cab,Completed,N/A,17.5,423.0,1,4
+RAP1599,2026-06-11,21:12:00,Delhi,Bike,Cancelled by Customer,Address Issue,7.7,0.0,,
+RAP1600,2026-04-19,09:58:00,Bangalore,Auto,Cancelled by Driver,Vehicle Breakdown,12.7,0.0,,
+RAP1601,2026-04-26,06:32:00,Bangalore,Bike,Completed,N/A,10.9,162.8,3,4
+RAP1602,2026-04-26,02:29:00,Chennai,Cab,Cancelled by Customer,Vehicle Breakdown,2.7,0.0,,
+RAP1603,2026-03-24,16:58:00,Hyderabad,Auto,Completed,N/A,3.4,83.4,5,3
+RAP1604,2026-04-09,17:32:00,Chennai,Cab,Completed,N/A,13.3,331.6,3,4
+RAP1605,2026-06-18,19:10:00,Hyderabad,Bike,Completed,N/A,5.7,92.4,5,5
+RAP1606,2026-03-15,15:07:00,Hyderabad,Cab,Completed,N/A,23.7,536.4,4,5
+RAP1607,2026-05-20,18:38:00,Mumbai,Bike,Completed,N/A,6.3,103.6,4,5
+RAP1608,2026-01-02,08:35:00,Delhi,Auto,Completed,N/A,15.1,257.6,3,3
+RAP1609,2026-03-31,04:54:00,Bangalore,Auto,Cancelled by Customer,Address Issue,6.0,0.0,,
+RAP1610,2026-01-23,05:26:00,Hyderabad,Bike,Completed,N/A,8.3,136.6,5,5
+RAP1611,2026-02-15,21:47:00,Chennai,Bike,Completed,N/A,9.5,139.0,4,4
+RAP1612,2026-01-18,17:53:00,Chennai,Bike,Completed,N/A,2.5,53.0,4,4
+RAP1613,2026-02-23,16:39:00,Bangalore,Bike,Completed,N/A,8.0,113.0,4,5
+RAP1614,2026-06-30,09:38:00,Delhi,Bike,Completed,N/A,7.9,113.8,5,4
+RAP1615,2026-06-11,13:51:00,Hyderabad,Cab,Completed,N/A,10.8,258.6,1,2
+RAP1616,2026-06-10,18:47:00,Hyderabad,Auto,Cancelled by Driver,Vehicle Breakdown,2.1,0.0,,
+RAP1617,2026-03-31,14:40:00,Hyderabad,Bike,Completed,N/A,4.2,90.4,2,4
+RAP1618,2026-05-21,09:00:00,Bangalore,Auto,Completed,N/A,13.5,250.0,5,5
+RAP1619,2026-02-19,09:21:00,Mumbai,Cab,Cancelled by Customer,Change of Mind,8.0,0.0,,
+RAP1620,2026-06-10,12:55:00,Chennai,Cab,Completed,N/A,25.0,588.0,2,5
+RAP1621,2026-05-25,17:20:00,Chennai,Bike,Completed,N/A,8.6,143.2,5,5
+RAP1622,2026-01-17,21:17:00,Bangalore,Bike,Completed,N/A,7.0,104.0,5,4
+RAP1623,2026-06-02,07:50:00,Delhi,Auto,Completed,N/A,2.0,60.0,2,5
+RAP1624,2026-04-06,12:19:00,Hyderabad,Bike,Completed,N/A,5.2,78.4,5,5
+RAP1625,2026-04-24,13:51:00,Mumbai,Cab,Completed,N/A,12.2,298.4,5,5
+RAP1626,2026-03-25,07:55:00,Bangalore,Auto,Cancelled by Driver,Change of Mind,4.3,0.0,,
+RAP1627,2026-01-10,12:45:00,Chennai,Bike,Completed,N/A,1.7,54.4,5,4
+RAP1628,2026-01-12,06:49:00,Delhi,Bike,Cancelled by Customer,Change of Mind,5.8,0.0,,
+RAP1629,2026-02-19,09:34:00,Delhi,Auto,Completed,N/A,6.0,116.0,4,1
+RAP1630,2026-06-09,14:06:00,Hyderabad,Bike,Completed,N/A,4.1,86.2,5,5
+RAP1631,2026-02-13,06:39:00,Delhi,Bike,Completed,N/A,1.5,54.0,2,4
+RAP1632,2026-01-23,11:11:00,Chennai,Cab,Completed,N/A,21.6,504.2,5,4
+RAP1633,2026-02-20,17:42:00,Chennai,Bike,Cancelled by Driver,Vehicle Breakdown,9.2,0.0,,
+RAP1634,2026-01-24,18:58:00,Mumbai,Bike,Completed,N/A,8.2,137.4,4,4
+RAP1635,2026-02-27,07:57:00,Chennai,Bike,Completed,N/A,3.2,74.4,4,5
+RAP1636,2026-03-25,12:01:00,Bangalore,Bike,Completed,N/A,6.2,94.4,4,4
+RAP1637,2026-05-28,07:06:00,Mumbai,Auto,Cancelled by Customer,Address Issue,9.0,0.0,,
+RAP1638,2026-01-19,17:34:00,Mumbai,Bike,Completed,N/A,7.9,126.8,3,4
+RAP1639,2026-01-17,10:52:00,Chennai,Bike,Cancelled by Driver,High Demand Pricing,12.1,0.0,,
+RAP1640,2026-05-20,16:11:00,Bangalore,Auto,Completed,N/A,15.3,262.8,5,4
+RAP1641,2026-05-23,06:28:00,Hyderabad,Bike,Completed,N/A,7.7,128.4,5,5
+RAP1642,2026-04-08,09:41:00,Bangalore,Bike,Cancelled by Customer,High Demand Pricing,13.7,0.0,,
+RAP1643,2026-06-12,18:48:00,Hyderabad,Auto,Completed,N/A,6.3,134.8,5,4
+RAP1644,2026-06-24,19:19:00,Chennai,Auto,Completed,N/A,16.7,295.2,5,5
+RAP1645,2026-01-23,15:39:00,Chennai,Bike,Completed,N/A,4.4,78.8,5,5
+RAP1646,2026-01-01,16:52:00,Delhi,Bike,Completed,N/A,1.5,46.0,5,4
+RAP1647,2026-03-23,17:25:00,Mumbai,Bike,Completed,N/A,3.1,56.2,3,4
+RAP1648,2026-04-03,18:09:00,Delhi,Cab,Completed,N/A,6.6,162.2,5,4
+RAP1649,2026-05-05,16:08:00,Bangalore,Bike,Cancelled by Customer,Vehicle Breakdown,13.6,0.0,,
+RAP1650,2026-06-28,15:27:00,Chennai,Bike,Completed,N/A,7.2,115.4,4,4
+RAP1651,2026-04-19,15:36:00,Mumbai,Auto,Completed,N/A,9.8,184.8,5,5
+RAP1652,2026-01-09,22:36:00,Mumbai,Auto,Completed,N/A,9.4,187.4,2,5
+RAP1653,2026-05-15,22:48:00,Delhi,Bike,Completed,N/A,10.8,146.6,4,5
+RAP1654,2026-06-19,21:04:00,Chennai,Auto,Completed,N/A,2.4,63.4,4,1
+RAP1655,2026-04-27,13:30:00,Chennai,Auto,Completed,N/A,17.3,316.8,4,4
+RAP1656,2026-06-27,20:47:00,Delhi,Auto,Completed,N/A,2.5,70.0,5,5
+RAP1657,2026-06-18,22:51:00,Chennai,Bike,Completed,N/A,2.6,48.2,5,4
+RAP1658,2026-02-03,15:17:00,Delhi,Bike,Completed,N/A,3.1,70.2,5,5
+RAP1659,2026-04-05,18:16:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,6.1,0.0,,
+RAP1660,2026-01-22,21:38:00,Hyderabad,Auto,Cancelled by Customer,Vehicle Breakdown,11.9,0.0,,
+RAP1661,2026-03-02,16:46:00,Hyderabad,Bike,Completed,N/A,4.9,93.8,4,5
+RAP1662,2026-01-14,07:25:00,Mumbai,Bike,Completed,N/A,9.3,143.6,4,5
+RAP1663,2026-04-10,13:09:00,Chennai,Cab,Completed,N/A,28.0,645.0,4,4
+RAP1664,2026-05-16,16:02:00,Bangalore,Cab,Completed,N/A,28.8,661.6,5,5
+RAP1665,2026-03-11,09:17:00,Bangalore,Bike,Completed,N/A,6.2,110.4,5,5
+RAP1666,2026-05-31,17:33:00,Delhi,Auto,Cancelled by Driver,Address Issue,8.9,0.0,,
+RAP1667,2026-06-22,00:04:00,Bangalore,Bike,Completed,N/A,8.6,129.2,4,4
+RAP1668,2026-02-19,03:39:00,Bangalore,Bike,Completed,N/A,10.9,151.8,5,5
+RAP1669,2026-01-31,06:38:00,Hyderabad,Bike,Cancelled by Customer,High Demand Pricing,12.3,0.0,,
+RAP1670,2026-02-17,19:44:00,Hyderabad,Bike,Completed,N/A,11.3,170.6,4,5
+RAP1671,2026-04-20,16:42:00,Delhi,Bike,Cancelled by Customer,Address Issue,12.0,0.0,,
+RAP1672,2026-04-08,11:03:00,Delhi,Cab,Completed,N/A,14.9,357.8,5,4
+RAP1673,2026-04-11,07:31:00,Bangalore,Bike,Cancelled by Customer,Change of Mind,9.8,0.0,,
+RAP1674,2026-01-28,19:45:00,Delhi,Bike,Completed,N/A,7.4,111.8,5,1
+RAP1675,2026-05-08,07:40:00,Bangalore,Cab,Completed,N/A,10.2,261.4,4,4
+RAP1676,2026-01-01,13:49:00,Mumbai,Bike,Completed,N/A,9.1,149.2,5,5
+RAP1677,2026-01-01,10:44:00,Mumbai,Bike,Completed,N/A,11.9,167.8,5,4
+RAP1678,2026-06-11,23:41:00,Bangalore,Bike,Cancelled by Customer,Address Issue,2.6,0.0,,
+RAP1679,2026-04-28,17:18:00,Hyderabad,Bike,Completed,N/A,5.3,84.6,4,4
+RAP1680,2026-01-28,16:22:00,Mumbai,Bike,Completed,N/A,9.1,128.2,1,2
+RAP1681,2026-06-01,08:24:00,Bangalore,Auto,Completed,N/A,9.7,195.2,4,5
+RAP1682,2026-01-10,10:21:00,Bangalore,Bike,Completed,N/A,8.3,130.6,4,5
+RAP1683,2026-05-18,07:37:00,Hyderabad,Cab,Completed,N/A,6.8,184.6,1,5
+RAP1684,2026-06-08,05:44:00,Hyderabad,Bike,Completed,N/A,11.0,172.0,2,5
+RAP1685,2026-06-01,06:52:00,Bangalore,Bike,Completed,N/A,7.8,110.6,5,4
+RAP1686,2026-06-23,11:07:00,Chennai,Bike,Completed,N/A,11.6,160.2,5,5
+RAP1687,2026-03-27,06:17:00,Hyderabad,Auto,Completed,N/A,7.6,141.6,4,5
+RAP1688,2026-01-11,07:50:00,Chennai,Bike,Completed,N/A,10.7,145.4,1,4
+RAP1689,2026-01-23,16:37:00,Delhi,Bike,Cancelled by Customer,Vehicle Breakdown,10.8,0.0,,
+RAP1690,2026-02-22,07:17:00,Chennai,Bike,Completed,N/A,3.1,74.2,1,4
+RAP1691,2026-05-08,15:05:00,Delhi,Bike,Completed,N/A,3.7,62.4,5,5
+RAP1692,2026-06-08,10:48:00,Chennai,Bike,Completed,N/A,8.0,117.0,4,4
+RAP1693,2026-02-08,16:58:00,Mumbai,Bike,Completed,N/A,11.2,150.4,5,4
+RAP1694,2026-04-22,08:39:00,Mumbai,Bike,Completed,N/A,11.2,154.4,3,2
+RAP1695,2026-05-12,07:57:00,Hyderabad,Auto,Completed,N/A,6.9,131.4,5,5
+RAP1696,2026-02-28,17:20:00,Hyderabad,Bike,Completed,N/A,10.6,154.2,5,3
+RAP1697,2026-05-30,13:56:00,Mumbai,Bike,Cancelled by Driver,Vehicle Breakdown,3.9,0.0,,
+RAP1698,2026-04-06,07:46:00,Hyderabad,Auto,Cancelled by Driver,Change of Mind,6.0,0.0,,
+RAP1699,2026-01-09,16:03:00,Delhi,Bike,Cancelled by Customer,Vehicle Breakdown,7.1,0.0,,
+RAP1700,2026-03-29,08:18:00,Chennai,Bike,Cancelled by Customer,High Demand Pricing,13.7,0.0,,
+RAP1701,2026-05-28,21:54:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,13.1,0.0,,
+RAP1702,2026-02-25,15:53:00,Mumbai,Bike,Completed,N/A,9.2,132.4,4,4
+RAP1703,2026-02-26,19:37:00,Hyderabad,Cab,Cancelled by Customer,Vehicle Breakdown,14.7,0.0,,
+RAP1704,2026-01-11,22:46:00,Chennai,Bike,Completed,N/A,6.4,116.8,5,3
+RAP1705,2026-05-07,08:35:00,Bangalore,Auto,Completed,N/A,5.1,107.6,4,5
+RAP1706,2026-01-24,01:42:00,Delhi,Bike,Completed,N/A,7.4,121.8,1,4
+RAP1707,2026-02-05,19:25:00,Hyderabad,Auto,Completed,N/A,9.2,182.2,1,5
+RAP1708,2026-04-09,19:21:00,Chennai,Bike,Completed,N/A,4.1,83.2,4,5
+RAP1709,2026-06-25,06:56:00,Delhi,Auto,Completed,N/A,17.1,309.6,4,3
+RAP1710,2026-04-09,10:39:00,Bangalore,Bike,Completed,N/A,7.2,103.4,5,5
+RAP1711,2026-02-05,22:15:00,Chennai,Bike,Completed,N/A,11.3,168.6,5,5
+RAP1712,2026-02-27,09:57:00,Delhi,Bike,Completed,N/A,1.8,47.6,4,4
+RAP1713,2026-05-15,18:30:00,Chennai,Auto,Completed,N/A,6.3,134.8,4,5
+RAP1714,2026-06-27,18:56:00,Bangalore,Bike,Cancelled by Customer,Driver Delayed,2.6,0.0,,
+RAP1715,2026-02-15,09:04:00,Bangalore,Bike,Completed,N/A,2.8,52.6,5,5
+RAP1716,2026-06-10,02:26:00,Chennai,Cab,Completed,N/A,14.3,352.6,5,4
+RAP1717,2026-01-17,02:51:00,Hyderabad,Auto,Completed,N/A,7.0,145.0,4,5
+RAP1718,2026-03-25,13:42:00,Chennai,Auto,Completed,N/A,6.5,123.0,5,4
+RAP1719,2026-03-08,08:23:00,Delhi,Auto,Completed,N/A,7.3,145.8,5,5
+RAP1720,2026-02-11,17:18:00,Hyderabad,Cab,Cancelled by Customer,Change of Mind,3.7,0.0,,
+RAP1721,2026-01-30,04:20:00,Chennai,Bike,Completed,N/A,3.2,70.4,5,5
+RAP1722,2026-03-30,07:28:00,Chennai,Cab,Completed,N/A,6.3,153.6,4,4
+RAP1723,2026-02-07,20:59:00,Delhi,Bike,Cancelled by Driver,High Demand Pricing,14.7,0.0,,
+RAP1724,2026-03-26,16:18:00,Mumbai,Cab,Cancelled by Driver,High Demand Pricing,10.5,0.0,,
+RAP1725,2026-05-25,17:59:00,Mumbai,Bike,Completed,N/A,6.4,92.8,3,5
+RAP1726,2026-03-20,02:39:00,Hyderabad,Bike,Completed,N/A,1.8,56.6,3,5
+RAP1727,2026-03-13,08:05:00,Chennai,Auto,Completed,N/A,17.3,307.8,4,4
+RAP1728,2026-06-04,15:03:00,Delhi,Bike,Completed,N/A,5.8,96.6,4,4
+RAP1729,2026-03-31,09:28:00,Chennai,Bike,Completed,N/A,6.0,100.0,5,4
+RAP1730,2026-04-19,17:26:00,Hyderabad,Auto,Completed,N/A,3.9,86.4,4,5
+RAP1731,2026-03-27,06:37:00,Mumbai,Bike,Completed,N/A,11.1,161.2,3,4
+RAP1732,2026-05-26,17:08:00,Hyderabad,Bike,Completed,N/A,7.2,102.4,5,4
+RAP1733,2026-05-30,09:35:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,5.0,0.0,,
+RAP1734,2026-06-13,18:30:00,Bangalore,Auto,Cancelled by Customer,Vehicle Breakdown,3.9,0.0,,
+RAP1735,2026-06-26,16:01:00,Bangalore,Auto,Completed,N/A,17.5,314.0,5,5
+RAP1736,2026-05-25,12:16:00,Mumbai,Cab,Cancelled by Customer,Address Issue,8.4,0.0,,
+RAP1737,2026-05-28,02:16:00,Hyderabad,Auto,Completed,N/A,9.1,182.6,3,4
+RAP1738,2026-03-11,10:40:00,Delhi,Bike,Completed,N/A,8.1,114.2,4,5
+RAP1739,2026-02-16,17:38:00,Hyderabad,Bike,Cancelled by Customer,Address Issue,5.2,0.0,,
+RAP1740,2026-06-28,16:06:00,Chennai,Auto,Cancelled by Customer,Driver Delayed,3.3,0.0,,
+RAP1741,2026-03-14,10:31:00,Mumbai,Bike,Cancelled by Driver,Driver Delayed,4.4,0.0,,
+RAP1742,2026-05-09,08:12:00,Chennai,Auto,Cancelled by Customer,High Demand Pricing,12.9,0.0,,
+RAP1743,2026-05-22,16:51:00,Bangalore,Bike,Cancelled by Driver,Driver Delayed,12.6,0.0,,
+RAP1744,2026-01-05,13:19:00,Delhi,Bike,Completed,N/A,11.9,173.8,5,4
+RAP1745,2026-03-19,03:52:00,Bangalore,Bike,Cancelled by Customer,Change of Mind,10.8,0.0,,
+RAP1746,2026-03-20,07:08:00,Bangalore,Bike,Cancelled by Customer,Driver Delayed,2.5,0.0,,
+RAP1747,2026-05-04,17:02:00,Hyderabad,Bike,Cancelled by Customer,High Demand Pricing,9.5,0.0,,
+RAP1748,2026-05-01,07:16:00,Bangalore,Bike,Completed,N/A,9.3,151.6,3,5
+RAP1749,2026-05-31,19:11:00,Delhi,Bike,Completed,N/A,9.3,134.6,5,4
+RAP1750,2026-02-11,18:49:00,Chennai,Bike,Completed,N/A,2.3,60.6,5,5
+RAP1751,2026-02-19,21:10:00,Chennai,Bike,Completed,N/A,11.2,165.4,5,4
+RAP1752,2026-06-28,15:28:00,Bangalore,Bike,Completed,N/A,5.3,84.6,4,4
+RAP1753,2026-03-22,07:07:00,Chennai,Bike,Cancelled by Customer,Address Issue,9.0,0.0,,
+RAP1754,2026-01-11,06:31:00,Bangalore,Bike,Completed,N/A,9.2,146.4,5,4
+RAP1755,2026-05-22,11:54:00,Mumbai,Bike,Completed,N/A,10.3,153.6,5,4
+RAP1756,2026-01-04,23:31:00,Bangalore,Bike,Completed,N/A,8.5,120.0,3,4
+RAP1757,2026-06-01,22:47:00,Hyderabad,Bike,Cancelled by Driver,Address Issue,4.2,0.0,,
+RAP1758,2026-04-14,07:53:00,Mumbai,Auto,Completed,N/A,13.3,245.8,5,5
+RAP1759,2026-06-14,20:22:00,Mumbai,Auto,Cancelled by Driver,Vehicle Breakdown,8.4,0.0,,
+RAP1760,2026-02-07,17:06:00,Bangalore,Bike,Completed,N/A,8.0,115.0,1,5
+RAP1761,2026-01-18,13:01:00,Hyderabad,Bike,Completed,N/A,2.8,67.6,5,5
+RAP1762,2026-06-19,17:49:00,Mumbai,Auto,Completed,N/A,12.4,228.4,4,5
+RAP1763,2026-05-19,14:48:00,Bangalore,Cab,Cancelled by Customer,Driver Delayed,6.7,0.0,,
+RAP1764,2026-03-22,18:28:00,Mumbai,Bike,Completed,N/A,8.3,138.6,4,5
+RAP1765,2026-05-06,11:19:00,Mumbai,Bike,Completed,N/A,8.5,138.0,5,5
+RAP1766,2026-05-01,13:54:00,Hyderabad,Bike,Completed,N/A,6.5,105.0,5,4
+RAP1767,2026-03-14,09:01:00,Chennai,Bike,Cancelled by Customer,Address Issue,12.4,0.0,,
+RAP1768,2026-05-30,03:57:00,Delhi,Bike,Completed,N/A,11.9,170.8,4,5
+RAP1769,2026-03-05,08:19:00,Chennai,Bike,Completed,N/A,10.6,145.2,4,1
+RAP1770,2026-03-25,04:42:00,Mumbai,Auto,Cancelled by Driver,Address Issue,1.8,0.0,,
+RAP1771,2026-05-01,15:20:00,Mumbai,Auto,Completed,N/A,3.1,79.6,3,5
+RAP1772,2026-03-28,13:51:00,Delhi,Bike,Completed,N/A,11.7,161.4,4,5
+RAP1773,2026-01-20,18:34:00,Hyderabad,Bike,Completed,N/A,12.0,171.0,5,5
+RAP1774,2026-01-24,17:37:00,Bangalore,Auto,Completed,N/A,10.8,203.8,4,4
+RAP1775,2026-01-20,16:19:00,Chennai,Auto,Completed,N/A,10.4,187.4,4,4
+RAP1776,2026-05-12,12:48:00,Chennai,Bike,Completed,N/A,8.8,125.6,5,4
+RAP1777,2026-04-30,09:40:00,Chennai,Auto,Cancelled by Customer,Vehicle Breakdown,14.1,0.0,,
+RAP1778,2026-06-10,05:12:00,Delhi,Bike,Completed,N/A,9.3,150.6,4,4
+RAP1779,2026-03-23,18:58:00,Bangalore,Auto,Cancelled by Customer,Address Issue,12.6,0.0,,
+RAP1780,2026-06-15,07:43:00,Chennai,Bike,Completed,N/A,2.8,48.6,4,5
+RAP1781,2026-04-29,13:27:00,Mumbai,Auto,Completed,N/A,4.1,84.6,1,5
+RAP1782,2026-03-13,16:11:00,Bangalore,Cab,Completed,N/A,3.5,94.0,4,4
+RAP1783,2026-01-17,19:26:00,Delhi,Auto,Cancelled by Customer,Vehicle Breakdown,14.2,0.0,,
+RAP1784,2026-02-05,08:36:00,Chennai,Cab,Completed,N/A,25.4,597.8,5,4
+RAP1785,2026-01-24,08:07:00,Delhi,Bike,Completed,N/A,5.4,102.8,5,5
+RAP1786,2026-02-25,07:11:00,Hyderabad,Cab,Completed,N/A,9.9,250.8,2,5
+RAP1787,2026-06-29,21:20:00,Chennai,Bike,Completed,N/A,11.6,179.2,5,4
+RAP1788,2026-04-05,18:01:00,Chennai,Bike,Completed,N/A,9.8,133.6,5,5
+RAP1789,2026-03-03,08:24:00,Delhi,Auto,Completed,N/A,16.4,298.4,3,5
+RAP1790,2026-04-24,11:58:00,Mumbai,Cab,Cancelled by Driver,Address Issue,2.7,0.0,,
+RAP1791,2026-03-02,09:55:00,Hyderabad,Cab,Completed,N/A,26.7,626.4,5,5
+RAP1792,2026-03-12,19:52:00,Mumbai,Bike,Completed,N/A,10.3,160.6,4,5
+RAP1793,2026-01-26,18:44:00,Delhi,Bike,Completed,N/A,7.7,124.4,5,4
+RAP1794,2026-01-08,17:41:00,Hyderabad,Auto,Cancelled by Customer,Change of Mind,1.5,0.0,,
+RAP1795,2026-02-21,15:20:00,Chennai,Bike,Completed,N/A,6.8,120.6,5,5
+RAP1796,2026-06-02,16:50:00,Delhi,Bike,Cancelled by Customer,Change of Mind,5.0,0.0,,
+RAP1797,2026-06-25,15:20:00,Delhi,Bike,Completed,N/A,3.2,65.4,5,5
+RAP1798,2026-02-27,02:01:00,Chennai,Auto,Completed,N/A,16.5,293.0,3,5
+RAP1799,2026-02-13,05:39:00,Mumbai,Auto,Completed,N/A,17.3,296.8,5,3
+RAP1800,2026-05-15,12:58:00,Mumbai,Auto,Completed,N/A,5.2,104.2,3,5
+RAP1801,2026-03-10,09:31:00,Mumbai,Bike,Cancelled by Customer,High Demand Pricing,4.4,0.0,,
+RAP1802,2026-03-14,17:12:00,Mumbai,Bike,Cancelled by Customer,Driver Delayed,5.4,0.0,,
+RAP1803,2026-03-09,08:28:00,Hyderabad,Bike,Completed,N/A,6.1,88.2,4,5
+RAP1804,2026-06-27,11:13:00,Mumbai,Auto,Completed,N/A,5.7,109.2,5,3
+RAP1805,2026-03-02,12:22:00,Chennai,Cab,Cancelled by Driver,High Demand Pricing,11.1,0.0,,
+RAP1806,2026-01-12,00:32:00,Chennai,Bike,Cancelled by Driver,Address Issue,3.3,0.0,,
+RAP1807,2026-05-24,04:11:00,Delhi,Bike,Completed,N/A,4.9,87.8,3,4
+RAP1808,2026-05-16,12:16:00,Bangalore,Bike,Cancelled by Driver,Vehicle Breakdown,13.3,0.0,,
+RAP1809,2026-03-13,17:59:00,Mumbai,Bike,Cancelled by Customer,High Demand Pricing,12.7,0.0,,
+RAP1810,2026-03-09,13:27:00,Hyderabad,Bike,Cancelled by Driver,Change of Mind,9.0,0.0,,
+RAP1811,2026-06-18,16:28:00,Bangalore,Bike,Completed,N/A,3.2,68.4,4,5
+RAP1812,2026-04-22,07:57:00,Mumbai,Bike,Completed,N/A,8.9,136.8,4,3
+RAP1813,2026-02-07,07:05:00,Hyderabad,Cab,Completed,N/A,7.5,196.0,5,5
+RAP1814,2026-06-19,15:37:00,Bangalore,Bike,Completed,N/A,5.7,85.4,4,4
+RAP1815,2026-01-25,19:01:00,Delhi,Auto,Completed,N/A,8.0,161.0,5,3
+RAP1816,2026-03-24,07:05:00,Mumbai,Auto,Completed,N/A,9.0,167.0,5,1
+RAP1817,2026-01-12,16:28:00,Delhi,Cab,Cancelled by Driver,High Demand Pricing,3.2,0.0,,
+RAP1818,2026-01-13,18:18:00,Delhi,Auto,Completed,N/A,10.5,202.0,4,4
+RAP1819,2026-02-15,08:49:00,Mumbai,Bike,Cancelled by Customer,Change of Mind,6.7,0.0,,
+RAP1820,2026-04-14,09:48:00,Hyderabad,Bike,Completed,N/A,5.9,110.8,5,5
+RAP1821,2026-06-04,07:42:00,Bangalore,Auto,Completed,N/A,9.6,180.6,4,5
+RAP1822,2026-04-19,06:27:00,Delhi,Auto,Completed,N/A,8.5,152.0,4,5
+RAP1823,2026-06-23,08:43:00,Hyderabad,Cab,Completed,N/A,20.5,468.0,4,4
+RAP1824,2026-05-03,09:08:00,Delhi,Auto,Completed,N/A,6.4,118.4,5,5
+RAP1825,2026-05-12,07:27:00,Mumbai,Bike,Completed,N/A,7.3,110.6,4,5
+RAP1826,2026-05-09,01:47:00,Mumbai,Bike,Completed,N/A,5.4,81.8,4,5
+RAP1827,2026-03-22,15:29:00,Mumbai,Auto,Completed,N/A,17.5,320.0,3,4
+RAP1828,2026-06-04,08:43:00,Bangalore,Bike,Completed,N/A,5.5,81.0,3,4
+RAP1829,2026-06-27,11:42:00,Chennai,Auto,Completed,N/A,14.9,272.4,4,5
+RAP1830,2026-06-26,16:51:00,Delhi,Bike,Completed,N/A,3.3,54.6,5,4
+RAP1831,2026-01-07,08:41:00,Hyderabad,Auto,Completed,N/A,11.8,228.8,4,3
+RAP1832,2026-04-29,07:27:00,Bangalore,Bike,Cancelled by Driver,Vehicle Breakdown,14.5,0.0,,
+RAP1833,2026-05-01,02:28:00,Chennai,Bike,Completed,N/A,10.2,149.4,2,1
+RAP1834,2026-06-11,18:27:00,Mumbai,Auto,Completed,N/A,11.3,212.8,5,2
+RAP1835,2026-04-13,13:37:00,Chennai,Cab,Cancelled by Driver,Vehicle Breakdown,4.6,0.0,,
+RAP1836,2026-01-16,14:27:00,Chennai,Bike,Completed,N/A,10.8,157.6,5,3
+RAP1837,2026-06-09,20:22:00,Mumbai,Auto,Completed,N/A,6.3,121.8,4,4
+RAP1838,2026-05-10,08:58:00,Delhi,Cab,Cancelled by Customer,Vehicle Breakdown,3.3,0.0,,
+RAP1839,2026-03-17,17:24:00,Mumbai,Auto,Completed,N/A,13.6,257.6,4,5
+RAP1840,2026-02-11,15:18:00,Bangalore,Auto,Completed,N/A,4.8,110.8,4,5
+RAP1841,2026-05-07,09:13:00,Chennai,Bike,Completed,N/A,10.7,154.4,5,4
+RAP1842,2026-05-09,03:04:00,Delhi,Bike,Completed,N/A,2.5,52.0,4,5
+RAP1843,2026-04-01,17:49:00,Chennai,Bike,Completed,N/A,8.7,135.4,5,3
+RAP1844,2026-01-13,20:28:00,Mumbai,Cab,Cancelled by Customer,Driver Delayed,12.1,0.0,,
+RAP1845,2026-06-06,17:06:00,Chennai,Bike,Completed,N/A,8.0,117.0,5,4
+RAP1846,2026-03-16,17:48:00,Chennai,Bike,Cancelled by Customer,Change of Mind,10.2,0.0,,
+RAP1847,2026-03-27,18:07:00,Hyderabad,Bike,Completed,N/A,9.5,136.0,5,4
+RAP1848,2026-03-15,13:05:00,Delhi,Bike,Cancelled by Customer,Address Issue,10.0,0.0,,
+RAP1849,2026-03-04,07:48:00,Chennai,Bike,Completed,N/A,9.9,146.8,5,5
+RAP1850,2026-05-13,18:23:00,Bangalore,Bike,Cancelled by Customer,High Demand Pricing,14.2,0.0,,
+RAP1851,2026-01-22,10:25:00,Hyderabad,Bike,Completed,N/A,1.6,54.2,3,5
+RAP1852,2026-06-11,22:51:00,Chennai,Cab,Completed,N/A,26.9,628.8,5,4
+RAP1853,2026-03-22,19:00:00,Delhi,Cab,Completed,N/A,7.0,181.0,4,4
+RAP1854,2026-05-20,15:39:00,Mumbai,Auto,Cancelled by Customer,Vehicle Breakdown,12.0,0.0,,
+RAP1855,2026-03-19,06:34:00,Delhi,Bike,Completed,N/A,10.7,159.4,5,4
+RAP1856,2026-01-24,13:19:00,Chennai,Bike,Completed,N/A,1.5,58.0,4,4
+RAP1857,2026-03-19,17:32:00,Bangalore,Auto,Cancelled by Customer,Address Issue,10.0,0.0,,
+RAP1858,2026-04-01,07:48:00,Bangalore,Bike,Completed,N/A,1.3,40.6,5,5
+RAP1859,2026-05-29,14:57:00,Chennai,Auto,Completed,N/A,6.4,138.4,5,5
+RAP1860,2026-06-22,07:24:00,Chennai,Auto,Completed,N/A,10.0,181.0,5,4
+RAP1861,2026-01-26,07:27:00,Mumbai,Bike,Completed,N/A,10.8,159.6,4,3
+RAP1862,2026-06-23,14:37:00,Chennai,Bike,Completed,N/A,4.0,78.0,5,5
+RAP1863,2026-06-26,20:31:00,Mumbai,Auto,Completed,N/A,3.6,94.6,4,5
+RAP1864,2026-05-12,19:07:00,Hyderabad,Bike,Completed,N/A,2.9,66.8,4,5
+RAP1865,2026-06-04,18:07:00,Bangalore,Bike,Completed,N/A,6.8,99.6,4,5
+RAP1866,2026-03-19,09:01:00,Hyderabad,Bike,Completed,N/A,1.7,44.4,5,4
+RAP1867,2026-05-06,00:35:00,Delhi,Bike,Completed,N/A,6.4,100.8,5,5
+RAP1868,2026-04-07,13:46:00,Chennai,Bike,Completed,N/A,8.1,136.2,4,4
+RAP1869,2026-03-25,06:39:00,Chennai,Bike,Completed,N/A,5.5,98.0,1,5
+RAP1870,2026-04-24,17:41:00,Bangalore,Cab,Completed,N/A,18.4,444.8,5,4
+RAP1871,2026-06-15,07:35:00,Bangalore,Bike,Completed,N/A,7.4,104.8,5,5
+RAP1872,2026-05-02,13:01:00,Bangalore,Auto,Completed,N/A,17.4,301.4,5,4
+RAP1873,2026-06-30,18:37:00,Mumbai,Bike,Completed,N/A,4.7,89.4,1,5
+RAP1874,2026-01-06,10:11:00,Mumbai,Bike,Completed,N/A,5.3,80.6,3,3
+RAP1875,2026-02-13,09:11:00,Delhi,Auto,Completed,N/A,17.2,311.2,3,5
+RAP1876,2026-03-25,08:45:00,Bangalore,Bike,Completed,N/A,2.7,57.4,4,5
+RAP1877,2026-01-31,05:15:00,Chennai,Auto,Completed,N/A,13.9,249.4,5,4
+RAP1878,2026-03-23,12:26:00,Bangalore,Bike,Completed,N/A,3.7,59.4,4,5
+RAP1879,2026-06-22,06:48:00,Chennai,Auto,Completed,N/A,10.9,203.4,2,5
+RAP1880,2026-02-22,17:09:00,Delhi,Bike,Completed,N/A,3.8,73.6,5,5
+RAP1881,2026-01-11,00:29:00,Chennai,Bike,Cancelled by Driver,Driver Delayed,2.3,0.0,,
+RAP1882,2026-05-04,09:16:00,Mumbai,Cab,Cancelled by Customer,Change of Mind,9.4,0.0,,
+RAP1883,2026-05-11,09:10:00,Chennai,Auto,Completed,N/A,8.0,146.0,5,5
+RAP1884,2026-03-13,19:13:00,Chennai,Bike,Cancelled by Customer,Address Issue,10.1,0.0,,
+RAP1885,2026-04-26,09:42:00,Delhi,Bike,Completed,N/A,7.7,107.4,5,4
+RAP1886,2026-01-01,15:00:00,Bangalore,Auto,Completed,N/A,16.3,297.8,4,4
+RAP1887,2026-01-21,17:41:00,Bangalore,Bike,Cancelled by Customer,Vehicle Breakdown,10.6,0.0,,
+RAP1888,2026-04-01,21:24:00,Chennai,Bike,Completed,N/A,9.5,151.0,5,3
+RAP1889,2026-04-05,20:28:00,Bangalore,Bike,Completed,N/A,4.2,87.4,4,3
+RAP1890,2026-06-07,15:51:00,Hyderabad,Bike,Completed,N/A,5.1,84.2,4,5
+RAP1891,2026-06-05,08:12:00,Mumbai,Bike,Completed,N/A,6.6,99.2,5,5
+RAP1892,2026-05-25,16:38:00,Chennai,Bike,Completed,N/A,9.3,130.6,4,5
+RAP1893,2026-02-28,19:46:00,Delhi,Bike,Completed,N/A,11.9,179.8,5,5
+RAP1894,2026-06-24,14:29:00,Bangalore,Cab,Completed,N/A,28.5,643.0,5,4
+RAP1895,2026-04-15,09:43:00,Chennai,Bike,Completed,N/A,9.4,150.8,4,4
+RAP1896,2026-04-18,14:20:00,Bangalore,Bike,Completed,N/A,10.7,168.4,1,5
+RAP1897,2026-06-26,11:04:00,Hyderabad,Bike,Completed,N/A,1.9,57.8,2,4
+RAP1898,2026-01-07,15:40:00,Delhi,Auto,Completed,N/A,9.3,173.8,5,5
+RAP1899,2026-05-14,18:04:00,Chennai,Auto,Cancelled by Customer,Vehicle Breakdown,9.3,0.0,,
+RAP1900,2026-01-22,22:58:00,Bangalore,Bike,Cancelled by Customer,Driver Delayed,12.1,0.0,,
+RAP1901,2026-01-16,20:28:00,Bangalore,Bike,Completed,N/A,1.9,58.8,2,3
+RAP1902,2026-04-08,11:39:00,Mumbai,Bike,Completed,N/A,8.3,114.6,4,4
+RAP1903,2026-04-20,19:39:00,Bangalore,Bike,Cancelled by Driver,Driver Delayed,7.6,0.0,,
+RAP1904,2026-03-26,15:06:00,Bangalore,Bike,Completed,N/A,7.6,112.2,5,3
+RAP1905,2026-05-11,08:26:00,Mumbai,Auto,Completed,N/A,5.5,128.0,1,3
+RAP1906,2026-05-30,12:41:00,Delhi,Bike,Cancelled by Customer,Change of Mind,3.5,0.0,,
+RAP1907,2026-03-21,15:18:00,Delhi,Cab,Completed,N/A,20.8,476.6,2,5
+RAP1908,2026-05-24,18:27:00,Delhi,Bike,Completed,N/A,11.0,172.0,2,4
+RAP1909,2026-05-02,16:29:00,Chennai,Auto,Cancelled by Customer,High Demand Pricing,14.5,0.0,,
+RAP1910,2026-06-07,09:21:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,8.2,0.0,,
+RAP1911,2026-01-01,16:44:00,Hyderabad,Bike,Completed,N/A,6.4,115.8,5,4
+RAP1912,2026-04-07,08:11:00,Bangalore,Bike,Completed,N/A,1.5,36.0,3,4
+RAP1913,2026-06-11,15:48:00,Delhi,Bike,Completed,N/A,3.3,59.6,4,4
+RAP1914,2026-02-14,10:35:00,Hyderabad,Bike,Completed,N/A,10.3,141.6,1,5
+RAP1915,2026-04-08,16:56:00,Bangalore,Bike,Completed,N/A,6.1,99.2,5,5
+RAP1916,2026-05-15,22:39:00,Mumbai,Cab,Completed,N/A,6.9,170.8,5,4
+RAP1917,2026-04-07,16:20:00,Chennai,Bike,Completed,N/A,11.1,172.2,5,4
+RAP1918,2026-05-18,09:09:00,Delhi,Bike,Completed,N/A,4.2,69.4,5,5
+RAP1919,2026-05-06,08:05:00,Mumbai,Auto,Completed,N/A,4.3,95.8,5,5
+RAP1920,2026-05-11,10:33:00,Mumbai,Bike,Completed,N/A,6.9,112.8,5,4
+RAP1921,2026-03-10,15:40:00,Chennai,Auto,Completed,N/A,16.3,289.8,5,4
+RAP1922,2026-03-20,11:24:00,Chennai,Bike,Cancelled by Customer,Address Issue,8.9,0.0,,
+RAP1923,2026-02-04,17:18:00,Mumbai,Bike,Completed,N/A,1.6,50.2,5,4
+RAP1924,2026-04-30,12:23:00,Mumbai,Bike,Completed,N/A,3.1,59.2,4,3
+RAP1925,2026-01-22,09:32:00,Chennai,Bike,Completed,N/A,4.2,72.4,2,3
+RAP1926,2026-01-10,14:21:00,Hyderabad,Auto,Completed,N/A,13.8,259.8,5,4
+RAP1927,2026-06-30,15:08:00,Chennai,Cab,Completed,N/A,11.1,270.2,5,4
+RAP1928,2026-04-14,18:48:00,Bangalore,Bike,Completed,N/A,9.4,131.8,5,4
+RAP1929,2026-02-23,13:33:00,Chennai,Auto,Cancelled by Customer,Vehicle Breakdown,6.1,0.0,,
+RAP1930,2026-01-22,09:12:00,Mumbai,Auto,Completed,N/A,5.0,109.0,5,2
+RAP1931,2026-02-05,15:08:00,Delhi,Cab,Completed,N/A,24.9,573.8,4,4
+RAP1932,2026-06-25,17:48:00,Chennai,Bike,Completed,N/A,7.3,103.6,5,4
+RAP1933,2026-03-26,14:51:00,Chennai,Cab,Completed,N/A,13.6,326.2,4,4
+RAP1934,2026-05-17,10:30:00,Bangalore,Bike,Cancelled by Driver,Address Issue,2.8,0.0,,
+RAP1935,2026-01-27,16:11:00,Bangalore,Auto,Completed,N/A,1.9,51.4,2,5
+RAP1936,2026-03-14,08:18:00,Chennai,Bike,Completed,N/A,6.8,101.6,4,5
+RAP1937,2026-04-11,07:07:00,Hyderabad,Bike,Completed,N/A,1.9,43.8,3,4
+RAP1938,2026-04-21,18:42:00,Mumbai,Bike,Completed,N/A,4.6,76.2,4,5
+RAP1939,2026-03-12,08:09:00,Mumbai,Bike,Completed,N/A,9.9,149.8,4,5
+RAP1940,2026-05-06,12:36:00,Bangalore,Auto,Completed,N/A,16.0,285.0,4,5
+RAP1941,2026-03-18,11:52:00,Hyderabad,Bike,Completed,N/A,7.9,122.8,4,5
+RAP1942,2026-02-16,16:06:00,Mumbai,Auto,Completed,N/A,16.1,277.6,4,5
+RAP1943,2026-03-16,16:04:00,Hyderabad,Cab,Completed,N/A,23.6,537.2,5,3
+RAP1944,2026-01-27,13:49:00,Delhi,Bike,Completed,N/A,3.4,56.8,4,3
+RAP1945,2026-06-27,16:29:00,Mumbai,Bike,Completed,N/A,3.3,55.6,1,3
+RAP1946,2026-02-04,09:47:00,Mumbai,Bike,Completed,N/A,7.1,107.2,5,4
+RAP1947,2026-05-01,18:53:00,Hyderabad,Bike,Completed,N/A,2.3,51.6,3,5
+RAP1948,2026-02-13,06:48:00,Bangalore,Auto,Completed,N/A,7.4,139.4,5,5
+RAP1949,2026-05-17,08:44:00,Bangalore,Auto,Cancelled by Customer,Driver Delayed,6.8,0.0,,
+RAP1950,2026-03-20,12:38:00,Bangalore,Bike,Completed,N/A,3.4,62.8,4,4
+RAP1951,2026-01-24,01:01:00,Bangalore,Bike,Completed,N/A,8.4,122.8,5,3
+RAP1952,2026-06-20,07:10:00,Bangalore,Bike,Completed,N/A,4.7,88.4,5,5
+RAP1953,2026-05-19,11:27:00,Bangalore,Bike,Completed,N/A,4.7,71.4,4,4
+RAP1954,2026-04-10,08:14:00,Bangalore,Auto,Completed,N/A,11.8,204.8,2,4
+RAP1955,2026-03-19,17:31:00,Bangalore,Auto,Cancelled by Customer,High Demand Pricing,3.8,0.0,,
+RAP1956,2026-01-25,15:40:00,Mumbai,Auto,Cancelled by Driver,Change of Mind,6.0,0.0,,
+RAP1957,2026-06-12,17:44:00,Delhi,Cab,Completed,N/A,4.8,120.6,5,5
+RAP1958,2026-04-08,13:47:00,Hyderabad,Bike,Completed,N/A,1.3,30.6,5,5
+RAP1959,2026-03-21,08:27:00,Hyderabad,Auto,Completed,N/A,7.7,147.2,4,4
+RAP1960,2026-06-14,04:59:00,Chennai,Cab,Completed,N/A,26.7,606.4,4,5
+RAP1961,2026-01-11,14:26:00,Delhi,Auto,Completed,N/A,13.6,242.6,4,5
+RAP1962,2026-06-20,22:51:00,Hyderabad,Auto,Completed,N/A,6.8,137.8,5,3
+RAP1963,2026-05-06,06:12:00,Bangalore,Auto,Completed,N/A,4.9,95.4,3,5
+RAP1964,2026-02-22,08:05:00,Mumbai,Auto,Completed,N/A,13.4,236.4,4,5
+RAP1965,2026-03-19,09:28:00,Hyderabad,Bike,Cancelled by Customer,Driver Delayed,14.3,0.0,,
+RAP1966,2026-04-03,11:10:00,Mumbai,Bike,Completed,N/A,9.1,148.2,3,5
+RAP1967,2026-05-04,02:24:00,Mumbai,Cab,Cancelled by Customer,Address Issue,9.5,0.0,,
+RAP1968,2026-02-09,14:11:00,Delhi,Bike,Completed,N/A,4.3,83.6,5,3
+RAP1969,2026-02-04,17:12:00,Hyderabad,Cab,Completed,N/A,26.3,616.6,5,4
+RAP1970,2026-04-17,20:47:00,Delhi,Bike,Completed,N/A,11.9,159.8,4,2
+RAP1971,2026-02-01,10:36:00,Hyderabad,Bike,Completed,N/A,4.0,87.0,5,5
+RAP1972,2026-05-06,16:23:00,Bangalore,Auto,Cancelled by Driver,Change of Mind,4.8,0.0,,
+RAP1973,2026-01-09,20:23:00,Bangalore,Auto,Completed,N/A,5.8,121.8,5,4
+RAP1974,2026-03-05,15:42:00,Hyderabad,Bike,Cancelled by Customer,Vehicle Breakdown,6.9,0.0,,
+RAP1975,2026-05-31,22:05:00,Chennai,Cab,Cancelled by Customer,Change of Mind,12.7,0.0,,
+RAP1976,2026-03-06,16:32:00,Chennai,Auto,Completed,N/A,6.6,133.6,5,5
+RAP1977,2026-01-23,07:36:00,Delhi,Auto,Completed,N/A,5.0,118.0,4,4
+RAP1978,2026-02-13,18:00:00,Bangalore,Bike,Completed,N/A,6.9,117.8,4,4
+RAP1979,2026-02-15,10:45:00,Hyderabad,Bike,Completed,N/A,11.4,165.8,5,4
+RAP1980,2026-02-21,05:11:00,Hyderabad,Bike,Cancelled by Driver,Vehicle Breakdown,7.4,0.0,,
+RAP1981,2026-06-09,07:40:00,Hyderabad,Bike,Completed,N/A,2.5,47.0,4,5
+RAP1982,2026-05-03,13:48:00,Bangalore,Bike,Completed,N/A,11.5,174.0,5,5
+RAP1983,2026-01-25,08:50:00,Bangalore,Bike,Completed,N/A,11.6,162.2,5,4
+RAP1984,2026-03-28,15:21:00,Delhi,Auto,Completed,N/A,6.7,129.2,5,5
+RAP1985,2026-04-07,15:22:00,Delhi,Auto,Completed,N/A,15.9,281.4,5,5
+RAP1986,2026-02-05,02:07:00,Chennai,Bike,Completed,N/A,10.0,146.0,4,5
+RAP1987,2026-05-02,13:42:00,Hyderabad,Bike,Completed,N/A,11.4,161.8,1,4
+RAP1988,2026-01-12,21:47:00,Delhi,Auto,Completed,N/A,9.5,190.0,5,3
+RAP1989,2026-04-20,20:59:00,Mumbai,Cab,Cancelled by Customer,Driver Delayed,11.4,0.0,,
+RAP1990,2026-03-17,15:45:00,Hyderabad,Cab,Cancelled by Customer,High Demand Pricing,1.9,0.0,,
+RAP1991,2026-05-08,18:19:00,Chennai,Cab,Completed,N/A,27.2,616.4,4,5
+RAP1992,2026-03-04,08:48:00,Bangalore,Bike,Cancelled by Driver,Driver Delayed,3.7,0.0,,
+RAP1993,2026-03-25,19:49:00,Delhi,Bike,Completed,N/A,6.3,111.6,3,4
+RAP1994,2026-05-17,16:31:00,Bangalore,Auto,Completed,N/A,5.2,116.2,5,5
+RAP1995,2026-06-14,10:58:00,Mumbai,Auto,Cancelled by Customer,Vehicle Breakdown,12.4,0.0,,
+RAP1996,2026-02-27,08:18:00,Bangalore,Bike,Completed,N/A,7.6,112.2,5,3
+RAP1997,2026-04-05,07:20:00,Mumbai,Auto,Completed,N/A,2.5,72.0,3,4
+RAP1998,2026-04-19,09:23:00,Hyderabad,Bike,Completed,N/A,3.6,70.2,1,5
+RAP1999,2026-03-22,07:18:00,Hyderabad,Bike,Completed,N/A,7.7,111.4,5,5
+RAP2000,2026-06-29,03:20:00,Delhi,Bike,Completed,N/A,4.2,87.4,5,5
