@@ -11,8 +11,8 @@ An interactive, business intelligence dashboard built in Power BI to analyze urb
 
 ## 📊 Executive Overview & Preview
 
-![Executive Overview](dashboard.jpg)
-![Dashboard 2](image.jpg)
+![Executive Overview](dashboard.png)
+![Dashboard 2](image.png)
 
 ---
 
